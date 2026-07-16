@@ -40,3 +40,7 @@ tmp/
 .DS_Store
 Thumbs.dbdata/events/
 data/logs/plate_events.csv
+
+
+/data/events/
+/data/logs/plate_events.csv
