@@ -1,0 +1,186 @@
+{
+  "event_id": "EVT_20260710_164523",
+  "timestamp": "2026-07-10T16:45:25",
+  "plate": "34YR8255",
+  "status": "MANUEL_KONTROL",
+  "confidence": 0.0,
+  "votes": 10,
+  "total_valid_votes": 14,
+  "vote_distribution": {
+    "34YR8255": 7,
+    "34VRG2555": 1,
+    "34YRG2255": 1,
+    "34YR02255": 2,
+    "34YRD785": 1,
+    "34VR028": 1,
+    "34IR023": 1
+  },
+  "decision_time_sec": 2.1669,
+  "frames_used": 16,
+  "ocr_calls": 20,
+  "best_crop_path": "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\best_plate.png",
+  "debug_paths": {
+    "candidates": [
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_000.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_001.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_002.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_003.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_004.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_005.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_006.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_007.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_008.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_009.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_010.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_011.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_012.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_013.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_014.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_015.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_016.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_017.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_018.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\candidates\\candidate_019.png"
+    ],
+    "roi_samples": [
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_000.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_001.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_002.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_003.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_004.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_005.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_006.png",
+      "data\\events\\EVT_20260710_164523_34YR8255_MANUEL_KONTROL\\roi_samples\\roi_007.png"
+    ]
+  },
+  "timings": {
+    "frame_selection_time": 1.2626,
+    "detection_time": 0.1748,
+    "ocr_time": 0.7085,
+    "voting_time": 0.0117,
+    "decision_time": 2.1669,
+    "manual": false
+  },
+  "ocr_results": [
+    {
+      "raw_text": "34_10",
+      "plate": "3410",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34VRG2555",
+      "plate": "34VRG2555",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YRG2255",
+      "plate": "34YRG2255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR02255",
+      "plate": "34YR02255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR02255",
+      "plate": "34YR02255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YRGZ225",
+      "plate": "34YRGZ225",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YRGZ225",
+      "plate": "34YRGZ225",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YRRG255",
+      "plate": "34YRRG255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YRD785",
+      "plate": "34YRD785",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34VR028",
+      "plate": "34VR028",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34IR023",
+      "plate": "34IR023",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    },
+    {
+      "raw_text": "341RR77",
+      "plate": "341RR77",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "34YR8255",
+      "plate": "34YR8255",
+      "confidence": 0.0,
+      "valid": true
+    }
+  ]
+}

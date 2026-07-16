@@ -1,0 +1,150 @@
+{
+  "event_id": "EVT_20260710_164426",
+  "timestamp": "2026-07-10T16:44:28",
+  "plate": "",
+  "status": "MANUEL_KONTROL",
+  "confidence": 0.0,
+  "votes": 0,
+  "total_valid_votes": 0,
+  "vote_distribution": {},
+  "decision_time_sec": 2.0202,
+  "frames_used": 16,
+  "ocr_calls": 16,
+  "best_crop_path": "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\best_plate.png",
+  "debug_paths": {
+    "candidates": [
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_000.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_001.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_002.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_003.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_004.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_005.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_006.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_007.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_008.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_009.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_010.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_011.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_012.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_013.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_014.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\candidates\\candidate_015.png"
+    ],
+    "roi_samples": [
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_000.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_001.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_002.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_003.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_004.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_005.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_006.png",
+      "data\\events\\EVT_20260710_164426_NO_PLATE_MANUEL_KONTROL\\roi_samples\\roi_007.png"
+    ]
+  },
+  "timings": {
+    "frame_selection_time": 1.267,
+    "detection_time": 0.1701,
+    "ocr_time": 0.5799,
+    "voting_time": 0.0002,
+    "decision_time": 2.0202,
+    "manual": false
+  },
+  "ocr_results": [
+    {
+      "raw_text": "4YR8255",
+      "plate": "4YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YY82555",
+      "plate": "YY82555",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "4YR8255",
+      "plate": "4YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "4YRB255",
+      "plate": "4YRB255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR82255",
+      "plate": "YR82255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR82255",
+      "plate": "YR82255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YPR225",
+      "plate": "YPR225",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR8255",
+      "plate": "YR8255",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "YR82555",
+      "plate": "YR82555",
+      "confidence": 0.0,
+      "valid": false
+    },
+    {
+      "raw_text": "4YR8255",
+      "plate": "4YR8255",
+      "confidence": 0.0,
+      "valid": false
+    }
+  ]
+}

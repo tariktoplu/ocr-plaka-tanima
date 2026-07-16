@@ -1,0 +1,41 @@
+# Python sanal ortamı
+.venv/
+venv/
+env/
+
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Gizli ayarlar
+.env
+.env.*
+
+# Video ve büyük medya dosyaları
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Üretilen sonuçlar
+output/
+outputs/
+results/
+runs/
+temp/
+tmp/
+
+# Model dosyaları
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db

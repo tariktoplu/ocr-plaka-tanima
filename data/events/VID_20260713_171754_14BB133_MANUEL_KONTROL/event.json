@@ -1,0 +1,1254 @@
+{
+  "event_id": "VID_20260713_171754",
+  "timestamp": "2026-07-13T17:17:54",
+  "plate": "14BB133",
+  "status": "MANUEL_KONTROL",
+  "confidence": 0.0,
+  "votes": 4,
+  "total_valid_votes": 8,
+  "vote_distribution": {
+    "54BBB33": 2,
+    "14BB133": 4,
+    "14BB1380": 2
+  },
+  "decision_time_sec": 393.1441,
+  "frames_used": 19592,
+  "ocr_calls": 76,
+  "best_crop_path": "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\best_plate.png",
+  "debug_paths": {
+    "candidates": [
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_000.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_001.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_002.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_003.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_004.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_005.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_006.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_007.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_008.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_009.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_010.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_011.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_012.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_013.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_014.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_015.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_016.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_017.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_018.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_019.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_020.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_021.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_022.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_023.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_024.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_025.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_026.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_027.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_028.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_029.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_030.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_031.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_032.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_033.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_034.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_035.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_036.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_037.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_038.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_039.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_040.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_041.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_042.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_043.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_044.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_045.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_046.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_047.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_048.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_049.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_050.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_051.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_052.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_053.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_054.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_055.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_056.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_057.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_058.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\candidates\\candidate_059.png"
+    ],
+    "roi_samples": [
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_000.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_001.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_002.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_003.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_004.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_005.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_006.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_007.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_008.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_009.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_010.png",
+      "data\\events\\VID_20260713_171754_14BB133_MANUEL_KONTROL\\roi_samples\\roi_011.png"
+    ]
+  },
+  "timings": {
+    "decision_time": 393.1441,
+    "first_candidate_frame": 0,
+    "first_candidate_time_sec": 0.0,
+    "video_path": "video_kopya_plaka.mp4",
+    "frame_step": 1,
+    "roi": [
+      824,
+      485,
+      1160,
+      652
+    ],
+    "locked_plate": "14BB133",
+    "locked_frame_index": 46,
+    "locked_time_sec": 1.84
+  },
+  "ocr_results": [
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "raw_text": "54BBB33",
+      "plate": "54BBB33",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8081,
+      "bbox_in_roi": [
+        111,
+        0,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6423,
+      "bbox_in_roi": [
+        0,
+        0,
+        334,
+        54
+      ]
+    },
+    {
+      "frame_index": 1,
+      "time_sec": 0.04,
+      "raw_text": "54BBB33",
+      "plate": "54BBB33",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8081,
+      "bbox_in_roi": [
+        111,
+        0,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 1,
+      "time_sec": 0.04,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6448,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 2,
+      "time_sec": 0.08,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6447,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 3,
+      "time_sec": 0.12,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6447,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 4,
+      "time_sec": 0.16,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6447,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 5,
+      "time_sec": 0.2,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6446,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 6,
+      "time_sec": 0.24,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6446,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 7,
+      "time_sec": 0.28,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6445,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 8,
+      "time_sec": 0.32,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6446,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 9,
+      "time_sec": 0.36,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6447,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 10,
+      "time_sec": 0.4,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6447,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 11,
+      "time_sec": 0.44,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6444,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 12,
+      "time_sec": 0.48,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6444,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 13,
+      "time_sec": 0.52,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6445,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 14,
+      "time_sec": 0.56,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6446,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 15,
+      "time_sec": 0.6,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6307,
+      "bbox_in_roi": [
+        0,
+        0,
+        336,
+        54
+      ]
+    },
+    {
+      "frame_index": 16,
+      "time_sec": 0.64,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6308,
+      "bbox_in_roi": [
+        0,
+        0,
+        336,
+        54
+      ]
+    },
+    {
+      "frame_index": 17,
+      "time_sec": 0.68,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6333,
+      "bbox_in_roi": [
+        0,
+        0,
+        336,
+        54
+      ]
+    },
+    {
+      "frame_index": 18,
+      "time_sec": 0.72,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.645,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 19,
+      "time_sec": 0.76,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6451,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 20,
+      "time_sec": 0.8,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6449,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 21,
+      "time_sec": 0.84,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6449,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 22,
+      "time_sec": 0.88,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5527,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        53
+      ]
+    },
+    {
+      "frame_index": 23,
+      "time_sec": 0.92,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5527,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        53
+      ]
+    },
+    {
+      "frame_index": 24,
+      "time_sec": 0.96,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5527,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        53
+      ]
+    },
+    {
+      "frame_index": 25,
+      "time_sec": 1.0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5527,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        53
+      ]
+    },
+    {
+      "frame_index": 26,
+      "time_sec": 1.04,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5527,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        53
+      ]
+    },
+    {
+      "frame_index": 27,
+      "time_sec": 1.08,
+      "raw_text": "14EBB3",
+      "plate": "14EBB3",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6991,
+      "bbox_in_roi": [
+        99,
+        1,
+        214,
+        28
+      ]
+    },
+    {
+      "frame_index": 27,
+      "time_sec": 1.08,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6312,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "raw_text": "14EBB3",
+      "plate": "14EBB3",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6991,
+      "bbox_in_roi": [
+        99,
+        1,
+        214,
+        28
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6312,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 29,
+      "time_sec": 1.16,
+      "raw_text": "14EBB3",
+      "plate": "14EBB3",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7007,
+      "bbox_in_roi": [
+        99,
+        1,
+        214,
+        28
+      ]
+    },
+    {
+      "frame_index": 29,
+      "time_sec": 1.16,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6315,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 30,
+      "time_sec": 1.2,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6316,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 31,
+      "time_sec": 1.24,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6316,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 32,
+      "time_sec": 1.28,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6317,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        54
+      ]
+    },
+    {
+      "frame_index": 33,
+      "time_sec": 1.32,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6466,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        55
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7583,
+      "bbox_in_roi": [
+        113,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5484,
+      "bbox_in_roi": [
+        187,
+        0,
+        264,
+        32
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 35,
+      "time_sec": 1.4,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7581,
+      "bbox_in_roi": [
+        113,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 35,
+      "time_sec": 1.4,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.548,
+      "bbox_in_roi": [
+        187,
+        0,
+        264,
+        32
+      ]
+    },
+    {
+      "frame_index": 35,
+      "time_sec": 1.4,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7576,
+      "bbox_in_roi": [
+        113,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6827,
+      "bbox_in_roi": [
+        179,
+        0,
+        298,
+        32
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 37,
+      "time_sec": 1.48,
+      "raw_text": "1EBB188",
+      "plate": "1EBB188",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.765,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 37,
+      "time_sec": 1.48,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6829,
+      "bbox_in_roi": [
+        179,
+        0,
+        298,
+        32
+      ]
+    },
+    {
+      "frame_index": 37,
+      "time_sec": 1.48,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "1EBB133",
+      "plate": "1EBB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7649,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6781,
+      "bbox_in_roi": [
+        180,
+        0,
+        296,
+        32
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "raw_text": "BEBB188",
+      "plate": "BEBB188",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7652,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6781,
+      "bbox_in_roi": [
+        180,
+        0,
+        296,
+        32
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "BEBB188",
+      "plate": "BEBB188",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.765,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6781,
+      "bbox_in_roi": [
+        180,
+        0,
+        296,
+        32
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 41,
+      "time_sec": 1.64,
+      "raw_text": "1EBB188",
+      "plate": "1EBB188",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7653,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 41,
+      "time_sec": 1.64,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6643,
+      "bbox_in_roi": [
+        183,
+        0,
+        296,
+        32
+      ]
+    },
+    {
+      "frame_index": 41,
+      "time_sec": 1.64,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "1EBB188",
+      "plate": "1EBB188",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7651,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6643,
+      "bbox_in_roi": [
+        183,
+        0,
+        296,
+        32
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 43,
+      "time_sec": 1.72,
+      "raw_text": "14BB1380",
+      "plate": "14BB1380",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7646,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 43,
+      "time_sec": 1.72,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6732,
+      "bbox_in_roi": [
+        183,
+        0,
+        298,
+        32
+      ]
+    },
+    {
+      "frame_index": 43,
+      "time_sec": 1.72,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5349,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "14BB1380",
+      "plate": "14BB1380",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7646,
+      "bbox_in_roi": [
+        114,
+        1,
+        212,
+        27
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6732,
+      "bbox_in_roi": [
+        183,
+        0,
+        298,
+        32
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5348,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 45,
+      "time_sec": 1.8,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6732,
+      "bbox_in_roi": [
+        183,
+        0,
+        298,
+        32
+      ]
+    },
+    {
+      "frame_index": 45,
+      "time_sec": 1.8,
+      "raw_text": "00EEE",
+      "plate": "00EEE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.559,
+      "bbox_in_roi": [
+        68,
+        0,
+        219,
+        28
+      ]
+    },
+    {
+      "frame_index": 45,
+      "time_sec": 1.8,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5348,
+      "bbox_in_roi": [
+        0,
+        0,
+        333,
+        52
+      ]
+    },
+    {
+      "frame_index": 46,
+      "time_sec": 1.84,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7011,
+      "bbox_in_roi": [
+        105,
+        1,
+        213,
+        27
+      ]
+    }
+  ]
+}

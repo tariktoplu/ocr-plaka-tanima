@@ -1,0 +1,52 @@
+camera:
+  rtsp_url_env: "RTSP_URL"
+  default_fps: 15
+  reconnect_delay_sec: 2
+
+display:
+  preview_width: 1280
+  window_name: "Virtual Line ANPR"
+  show_trigger_overlay: false
+
+virtual_line:
+  x1: 330
+  y1: 355
+  x2: 900
+  y2: 355
+  trigger_band_height: 90
+  motion_threshold: 18
+  min_motion_area: 3500
+  required_consecutive_frames: 3
+  cooldown_seconds: 4.0
+
+plate_search_roi:
+  top_offset_from_line: 120
+  bottom_offset_from_line: -35
+  side_margin: 60
+
+plate_presence_trigger:
+  enabled: true
+  min_candidate_score: 0.45
+  required_consecutive_frames: 2
+  cooldown_seconds: 4.0
+
+event:
+  pre_seconds: 0.5
+  process_seconds: 1.2
+  max_frames_per_event: 16
+  max_candidates_per_frame: 3
+  max_total_ocr_calls: 30
+
+ocr:
+  model_name: "cct-s-v2-global-model"
+  early_stop_min_votes: 3
+  early_stop_min_confidence: 0.80
+  approve_min_votes: 3
+  approve_min_vote_ratio: 0.60
+  approve_min_confidence: 0.75
+
+output:
+  save_debug_candidates: true
+  save_best_crop: true
+  save_event_json: true
+  save_event_csv: true

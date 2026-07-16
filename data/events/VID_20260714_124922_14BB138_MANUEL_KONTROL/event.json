@@ -1,0 +1,1901 @@
+{
+  "event_id": "VID_20260714_124922",
+  "timestamp": "2026-07-14T12:49:22",
+  "plate": "14BB138",
+  "status": "MANUEL_KONTROL",
+  "confidence": 0.0,
+  "votes": 10,
+  "total_valid_votes": 16,
+  "vote_distribution": {
+    "14BB138": 10,
+    "14BB1338": 3,
+    "14BB113": 1,
+    "14BB118": 2
+  },
+  "decision_time_sec": 80.9506,
+  "frames_used": 2614,
+  "ocr_calls": 71,
+  "best_crop_path": "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\best_plate.png",
+  "debug_paths": {
+    "candidates": [
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_000.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_001.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_002.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_003.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_004.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_005.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_006.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_007.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_008.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_009.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_010.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_011.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_012.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_013.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_014.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_015.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_016.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_017.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_018.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_019.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_020.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_021.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_022.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_023.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_024.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_025.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_026.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_027.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_028.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_029.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_030.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_031.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_032.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_033.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_034.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_035.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_036.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_037.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_038.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_039.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_040.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_041.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_042.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_043.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_044.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_045.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_046.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_047.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_048.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_049.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_050.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_051.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_052.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_053.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_054.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_055.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_056.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_057.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_058.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\candidates\\candidate_059.png"
+    ],
+    "roi_samples": [
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_000.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_001.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_002.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_003.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_004.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_005.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_006.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_007.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_008.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_009.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_010.png",
+      "data\\events\\VID_20260714_124922_14BB138_MANUEL_KONTROL\\roi_samples\\roi_011.png"
+    ]
+  },
+  "timings": {
+    "decision_time": 80.9506,
+    "first_candidate_frame": 0,
+    "first_candidate_time_sec": 0.0,
+    "video_path": "video_kopya_plaka.mp4",
+    "frame_step": 1,
+    "rois": [
+      [
+        754,
+        444,
+        1203,
+        654
+      ],
+      [
+        1303,
+        440,
+        1699,
+        653
+      ]
+    ],
+    "locked_plate": "14BB138",
+    "locked_frame_index": 76,
+    "locked_time_sec": 3.04,
+    "soft_lock_plate": "14BB138",
+    "soft_lock_frame_index": 38,
+    "soft_lock_time_sec": 1.52
+  },
+  "ocr_results": [
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8364,
+      "candidate_quality": 0.8827,
+      "sharpness": 27733.88,
+      "edge_density": 0.3333,
+      "red_ratio": 0.0015,
+      "aspect_ratio": 3.542,
+      "candidate_size": [
+        85,
+        24
+      ],
+      "bbox_in_roi": [
+        189,
+        42,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6878,
+      "candidate_quality": 0.8795,
+      "sharpness": 8639.4,
+      "edge_density": 0.2113,
+      "red_ratio": 0.1277,
+      "aspect_ratio": 4.714,
+      "candidate_size": [
+        297,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        373,
+        94
+      ]
+    },
+    {
+      "frame_index": 1,
+      "time_sec": 0.04,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8364,
+      "candidate_quality": 0.8827,
+      "sharpness": 27733.88,
+      "edge_density": 0.3333,
+      "red_ratio": 0.0015,
+      "aspect_ratio": 3.542,
+      "candidate_size": [
+        85,
+        24
+      ],
+      "bbox_in_roi": [
+        189,
+        42,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 1,
+      "time_sec": 0.04,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6902,
+      "candidate_quality": 0.8803,
+      "sharpness": 8645.82,
+      "edge_density": 0.2117,
+      "red_ratio": 0.127,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 2,
+      "time_sec": 0.08,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8807,
+      "sharpness": 8636.16,
+      "edge_density": 0.2122,
+      "red_ratio": 0.1261,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 3,
+      "time_sec": 0.12,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8808,
+      "sharpness": 8642.31,
+      "edge_density": 0.2125,
+      "red_ratio": 0.126,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 4,
+      "time_sec": 0.16,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8808,
+      "sharpness": 8673.12,
+      "edge_density": 0.213,
+      "red_ratio": 0.126,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 5,
+      "time_sec": 0.2,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8811,
+      "sharpness": 8686.09,
+      "edge_density": 0.2129,
+      "red_ratio": 0.1253,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 6,
+      "time_sec": 0.24,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8812,
+      "sharpness": 8732.77,
+      "edge_density": 0.2131,
+      "red_ratio": 0.1251,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 7,
+      "time_sec": 0.28,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.69,
+      "candidate_quality": 0.8813,
+      "sharpness": 8694.62,
+      "edge_density": 0.2133,
+      "red_ratio": 0.1248,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 7,
+      "time_sec": 0.28,
+      "roi_index": 0,
+      "raw_text": "A",
+      "plate": "A",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7274,
+      "candidate_quality": 0.7831,
+      "sharpness": 6467.18,
+      "edge_density": 0.2051,
+      "red_ratio": 0.1233,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 8,
+      "time_sec": 0.32,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8813,
+      "sharpness": 8724.19,
+      "edge_density": 0.2136,
+      "red_ratio": 0.1247,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 8,
+      "time_sec": 0.32,
+      "roi_index": 0,
+      "raw_text": "A",
+      "plate": "A",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7274,
+      "candidate_quality": 0.7828,
+      "sharpness": 6451.57,
+      "edge_density": 0.2051,
+      "red_ratio": 0.1239,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 9,
+      "time_sec": 0.36,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6902,
+      "candidate_quality": 0.8813,
+      "sharpness": 8704.6,
+      "edge_density": 0.2136,
+      "red_ratio": 0.1249,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 10,
+      "time_sec": 0.4,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6902,
+      "candidate_quality": 0.8814,
+      "sharpness": 8733.34,
+      "edge_density": 0.2132,
+      "red_ratio": 0.1246,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 11,
+      "time_sec": 0.44,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.69,
+      "candidate_quality": 0.8814,
+      "sharpness": 8709.99,
+      "edge_density": 0.2131,
+      "red_ratio": 0.1245,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 11,
+      "time_sec": 0.44,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7272,
+      "candidate_quality": 0.7828,
+      "sharpness": 6417.0,
+      "edge_density": 0.207,
+      "red_ratio": 0.1239,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 12,
+      "time_sec": 0.48,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.69,
+      "candidate_quality": 0.8814,
+      "sharpness": 8733.52,
+      "edge_density": 0.2128,
+      "red_ratio": 0.1245,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 12,
+      "time_sec": 0.48,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7272,
+      "candidate_quality": 0.7828,
+      "sharpness": 6417.0,
+      "edge_density": 0.207,
+      "red_ratio": 0.1239,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 13,
+      "time_sec": 0.52,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.69,
+      "candidate_quality": 0.8814,
+      "sharpness": 8755.28,
+      "edge_density": 0.2125,
+      "red_ratio": 0.1245,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 13,
+      "time_sec": 0.52,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7272,
+      "candidate_quality": 0.7831,
+      "sharpness": 6418.53,
+      "edge_density": 0.2057,
+      "red_ratio": 0.1233,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 14,
+      "time_sec": 0.56,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6901,
+      "candidate_quality": 0.8814,
+      "sharpness": 8729.66,
+      "edge_density": 0.2127,
+      "red_ratio": 0.1247,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 14,
+      "time_sec": 0.56,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7272,
+      "candidate_quality": 0.7831,
+      "sharpness": 6418.53,
+      "edge_density": 0.2057,
+      "red_ratio": 0.1233,
+      "aspect_ratio": 2.913,
+      "candidate_size": [
+        67,
+        23
+      ],
+      "bbox_in_roi": [
+        296,
+        28,
+        363,
+        51
+      ]
+    },
+    {
+      "frame_index": 15,
+      "time_sec": 0.6,
+      "roi_index": 0,
+      "raw_text": "1",
+      "plate": "1",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6766,
+      "candidate_quality": 0.8767,
+      "sharpness": 8578.44,
+      "edge_density": 0.2079,
+      "red_ratio": 0.129,
+      "aspect_ratio": 4.794,
+      "candidate_size": [
+        302,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        378,
+        94
+      ]
+    },
+    {
+      "frame_index": 16,
+      "time_sec": 0.64,
+      "roi_index": 0,
+      "raw_text": "1",
+      "plate": "1",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6767,
+      "candidate_quality": 0.8767,
+      "sharpness": 8627.83,
+      "edge_density": 0.2096,
+      "red_ratio": 0.1291,
+      "aspect_ratio": 4.794,
+      "candidate_size": [
+        302,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        378,
+        94
+      ]
+    },
+    {
+      "frame_index": 17,
+      "time_sec": 0.68,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6791,
+      "candidate_quality": 0.8771,
+      "sharpness": 8679.25,
+      "edge_density": 0.21,
+      "red_ratio": 0.1292,
+      "aspect_ratio": 4.778,
+      "candidate_size": [
+        301,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        377,
+        94
+      ]
+    },
+    {
+      "frame_index": 18,
+      "time_sec": 0.72,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6906,
+      "candidate_quality": 0.8809,
+      "sharpness": 8833.84,
+      "edge_density": 0.2136,
+      "red_ratio": 0.1259,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 19,
+      "time_sec": 0.76,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6907,
+      "candidate_quality": 0.881,
+      "sharpness": 8879.79,
+      "edge_density": 0.2142,
+      "red_ratio": 0.1258,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 20,
+      "time_sec": 0.8,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6905,
+      "candidate_quality": 0.8809,
+      "sharpness": 8866.21,
+      "edge_density": 0.214,
+      "red_ratio": 0.1259,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 21,
+      "time_sec": 0.84,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6905,
+      "candidate_quality": 0.881,
+      "sharpness": 8864.23,
+      "edge_density": 0.2136,
+      "red_ratio": 0.1257,
+      "aspect_ratio": 4.698,
+      "candidate_size": [
+        296,
+        63
+      ],
+      "bbox_in_roi": [
+        76,
+        31,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 22,
+      "time_sec": 0.88,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5697,
+      "candidate_quality": 0.8513,
+      "sharpness": 10414.41,
+      "edge_density": 0.232,
+      "red_ratio": 0.1377,
+      "aspect_ratio": 5.585,
+      "candidate_size": [
+        296,
+        53
+      ],
+      "bbox_in_roi": [
+        76,
+        40,
+        372,
+        93
+      ]
+    },
+    {
+      "frame_index": 23,
+      "time_sec": 0.92,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5697,
+      "candidate_quality": 0.8513,
+      "sharpness": 10414.41,
+      "edge_density": 0.232,
+      "red_ratio": 0.1377,
+      "aspect_ratio": 5.585,
+      "candidate_size": [
+        296,
+        53
+      ],
+      "bbox_in_roi": [
+        76,
+        40,
+        372,
+        93
+      ]
+    },
+    {
+      "frame_index": 24,
+      "time_sec": 0.96,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5697,
+      "candidate_quality": 0.8513,
+      "sharpness": 10418.6,
+      "edge_density": 0.2315,
+      "red_ratio": 0.1377,
+      "aspect_ratio": 5.585,
+      "candidate_size": [
+        296,
+        53
+      ],
+      "bbox_in_roi": [
+        76,
+        40,
+        372,
+        93
+      ]
+    },
+    {
+      "frame_index": 25,
+      "time_sec": 1.0,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5697,
+      "candidate_quality": 0.8512,
+      "sharpness": 10373.42,
+      "edge_density": 0.232,
+      "red_ratio": 0.138,
+      "aspect_ratio": 5.585,
+      "candidate_size": [
+        296,
+        53
+      ],
+      "bbox_in_roi": [
+        76,
+        40,
+        372,
+        93
+      ]
+    },
+    {
+      "frame_index": 26,
+      "time_sec": 1.04,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5696,
+      "candidate_quality": 0.8512,
+      "sharpness": 10363.97,
+      "edge_density": 0.232,
+      "red_ratio": 0.138,
+      "aspect_ratio": 5.585,
+      "candidate_size": [
+        296,
+        53
+      ],
+      "bbox_in_roi": [
+        76,
+        40,
+        372,
+        93
+      ]
+    },
+    {
+      "frame_index": 27,
+      "time_sec": 1.08,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6638,
+      "candidate_quality": 0.8735,
+      "sharpness": 9131.28,
+      "edge_density": 0.2183,
+      "red_ratio": 0.1304,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 27,
+      "time_sec": 1.08,
+      "roi_index": 0,
+      "raw_text": "14BB1338",
+      "plate": "14BB1338",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7275,
+      "candidate_quality": 0.869,
+      "sharpness": 28286.79,
+      "edge_density": 0.3309,
+      "red_ratio": 0.0005,
+      "aspect_ratio": 4.13,
+      "candidate_size": [
+        95,
+        23
+      ],
+      "bbox_in_roi": [
+        179,
+        44,
+        274,
+        67
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6638,
+      "candidate_quality": 0.8735,
+      "sharpness": 9127.01,
+      "edge_density": 0.2189,
+      "red_ratio": 0.1304,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "roi_index": 0,
+      "raw_text": "14BB1338",
+      "plate": "14BB1338",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7276,
+      "candidate_quality": 0.869,
+      "sharpness": 28289.19,
+      "edge_density": 0.3304,
+      "red_ratio": 0.0005,
+      "aspect_ratio": 4.13,
+      "candidate_size": [
+        95,
+        23
+      ],
+      "bbox_in_roi": [
+        179,
+        44,
+        274,
+        67
+      ]
+    },
+    {
+      "frame_index": 29,
+      "time_sec": 1.16,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6641,
+      "candidate_quality": 0.8735,
+      "sharpness": 9161.74,
+      "edge_density": 0.2207,
+      "red_ratio": 0.1305,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 29,
+      "time_sec": 1.16,
+      "roi_index": 0,
+      "raw_text": "14BB1338",
+      "plate": "14BB1338",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7296,
+      "candidate_quality": 0.8694,
+      "sharpness": 28343.48,
+      "edge_density": 0.3304,
+      "red_ratio": 0.0005,
+      "aspect_ratio": 4.13,
+      "candidate_size": [
+        95,
+        23
+      ],
+      "bbox_in_roi": [
+        179,
+        44,
+        274,
+        67
+      ]
+    },
+    {
+      "frame_index": 30,
+      "time_sec": 1.2,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6642,
+      "candidate_quality": 0.8735,
+      "sharpness": 9185.82,
+      "edge_density": 0.2206,
+      "red_ratio": 0.1306,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 31,
+      "time_sec": 1.24,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6641,
+      "candidate_quality": 0.8734,
+      "sharpness": 9172.19,
+      "edge_density": 0.2201,
+      "red_ratio": 0.1308,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 32,
+      "time_sec": 1.28,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6643,
+      "candidate_quality": 0.8734,
+      "sharpness": 9194.13,
+      "edge_density": 0.2204,
+      "red_ratio": 0.1308,
+      "aspect_ratio": 4.852,
+      "candidate_size": [
+        296,
+        61
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        94
+      ]
+    },
+    {
+      "frame_index": 33,
+      "time_sec": 1.32,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6777,
+      "candidate_quality": 0.877,
+      "sharpness": 9078.15,
+      "edge_density": 0.2191,
+      "red_ratio": 0.1287,
+      "aspect_ratio": 4.774,
+      "candidate_size": [
+        296,
+        62
+      ],
+      "bbox_in_roi": [
+        76,
+        33,
+        372,
+        95
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "roi_index": 0,
+      "raw_text": "14BB113",
+      "plate": "14BB113",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.785,
+      "candidate_quality": 0.8639,
+      "sharpness": 30339.59,
+      "edge_density": 0.3478,
+      "red_ratio": 0.0016,
+      "aspect_ratio": 3.773,
+      "candidate_size": [
+        83,
+        22
+      ],
+      "bbox_in_roi": [
+        191,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5511,
+      "candidate_quality": 0.8453,
+      "sharpness": 11155.71,
+      "edge_density": 0.2482,
+      "red_ratio": 0.1428,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 35,
+      "time_sec": 1.4,
+      "roi_index": 0,
+      "raw_text": "14BB118",
+      "plate": "14BB118",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7848,
+      "candidate_quality": 0.8639,
+      "sharpness": 30330.81,
+      "edge_density": 0.3478,
+      "red_ratio": 0.0016,
+      "aspect_ratio": 3.773,
+      "candidate_size": [
+        83,
+        22
+      ],
+      "bbox_in_roi": [
+        191,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 35,
+      "time_sec": 1.4,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5511,
+      "candidate_quality": 0.8453,
+      "sharpness": 11159.08,
+      "edge_density": 0.2482,
+      "red_ratio": 0.1428,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "roi_index": 0,
+      "raw_text": "14BB118",
+      "plate": "14BB118",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7848,
+      "candidate_quality": 0.8639,
+      "sharpness": 30330.81,
+      "edge_density": 0.3478,
+      "red_ratio": 0.0016,
+      "aspect_ratio": 3.773,
+      "candidate_size": [
+        83,
+        22
+      ],
+      "bbox_in_roi": [
+        191,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.8452,
+      "sharpness": 11091.36,
+      "edge_density": 0.2479,
+      "red_ratio": 0.143,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 37,
+      "time_sec": 1.48,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7921,
+      "candidate_quality": 0.8643,
+      "sharpness": 30080.71,
+      "edge_density": 0.3459,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 37,
+      "time_sec": 1.48,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.8451,
+      "sharpness": 11038.88,
+      "edge_density": 0.2475,
+      "red_ratio": 0.1432,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7919,
+      "candidate_quality": 0.8642,
+      "sharpness": 30107.64,
+      "edge_density": 0.342,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.845,
+      "sharpness": 11005.36,
+      "edge_density": 0.2471,
+      "red_ratio": 0.1435,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7928,
+      "candidate_quality": 0.8644,
+      "sharpness": 29932.59,
+      "edge_density": 0.3415,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5511,
+      "candidate_quality": 0.845,
+      "sharpness": 10948.61,
+      "edge_density": 0.2474,
+      "red_ratio": 0.1435,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 39,
+      "time_sec": 1.56,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6939,
+      "candidate_quality": 0.7935,
+      "sharpness": 10864.75,
+      "edge_density": 0.2734,
+      "red_ratio": 0.2159,
+      "aspect_ratio": 2.909,
+      "candidate_size": [
+        96,
+        33
+      ],
+      "bbox_in_roi": [
+        260,
+        38,
+        356,
+        71
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7926,
+      "candidate_quality": 0.8644,
+      "sharpness": 29685.17,
+      "edge_density": 0.342,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.845,
+      "sharpness": 10909.24,
+      "edge_density": 0.2474,
+      "red_ratio": 0.1434,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6938,
+      "candidate_quality": 0.7938,
+      "sharpness": 10851.51,
+      "edge_density": 0.2734,
+      "red_ratio": 0.2153,
+      "aspect_ratio": 2.909,
+      "candidate_size": [
+        96,
+        33
+      ],
+      "bbox_in_roi": [
+        260,
+        38,
+        356,
+        71
+      ]
+    },
+    {
+      "frame_index": 41,
+      "time_sec": 1.64,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7927,
+      "candidate_quality": 0.8644,
+      "sharpness": 29615.67,
+      "edge_density": 0.3415,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 41,
+      "time_sec": 1.64,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5511,
+      "candidate_quality": 0.8451,
+      "sharpness": 10887.01,
+      "edge_density": 0.2472,
+      "red_ratio": 0.1433,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7924,
+      "candidate_quality": 0.8643,
+      "sharpness": 29494.24,
+      "edge_density": 0.3409,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.845,
+      "sharpness": 10846.84,
+      "edge_density": 0.2469,
+      "red_ratio": 0.1434,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 43,
+      "time_sec": 1.72,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7918,
+      "candidate_quality": 0.8642,
+      "sharpness": 29485.76,
+      "edge_density": 0.3387,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 43,
+      "time_sec": 1.72,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.845,
+      "sharpness": 10768.51,
+      "edge_density": 0.2466,
+      "red_ratio": 0.1435,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "roi_index": 0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7918,
+      "candidate_quality": 0.8642,
+      "sharpness": 29485.76,
+      "edge_density": 0.3387,
+      "red_ratio": 0.0017,
+      "aspect_ratio": 3.727,
+      "candidate_size": [
+        82,
+        22
+      ],
+      "bbox_in_roi": [
+        192,
+        44,
+        274,
+        66
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.551,
+      "candidate_quality": 0.845,
+      "sharpness": 10767.29,
+      "edge_density": 0.247,
+      "red_ratio": 0.1435,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    },
+    {
+      "frame_index": 45,
+      "time_sec": 1.8,
+      "roi_index": 0,
+      "raw_text": "E0EEE",
+      "plate": "E0EEE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.591,
+      "candidate_quality": 0.8767,
+      "sharpness": 28411.82,
+      "edge_density": 0.3303,
+      "red_ratio": 0.001,
+      "aspect_ratio": 5.208,
+      "candidate_size": [
+        125,
+        24
+      ],
+      "bbox_in_roi": [
+        151,
+        43,
+        276,
+        67
+      ]
+    },
+    {
+      "frame_index": 45,
+      "time_sec": 1.8,
+      "roi_index": 0,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5509,
+      "candidate_quality": 0.845,
+      "sharpness": 10789.98,
+      "edge_density": 0.247,
+      "red_ratio": 0.1435,
+      "aspect_ratio": 5.92,
+      "candidate_size": [
+        296,
+        50
+      ],
+      "bbox_in_roi": [
+        76,
+        41,
+        372,
+        91
+      ]
+    }
+  ]
+}

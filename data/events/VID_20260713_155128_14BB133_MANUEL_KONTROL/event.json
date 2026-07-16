@@ -1,0 +1,1312 @@
+{
+  "event_id": "VID_20260713_155128",
+  "timestamp": "2026-07-13T15:51:28",
+  "plate": "14BB133",
+  "status": "MANUEL_KONTROL",
+  "confidence": 0.0,
+  "votes": 18,
+  "total_valid_votes": 21,
+  "vote_distribution": {
+    "14BB138": 5,
+    "14BB133": 11,
+    "14BB1338": 2,
+    "14BR133": 3
+  },
+  "decision_time_sec": 4.4696,
+  "frames_used": 55,
+  "ocr_calls": 80,
+  "best_crop_path": "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\best_plate.png",
+  "debug_paths": {
+    "candidates": [
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_000.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_001.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_002.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_003.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_004.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_005.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_006.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_007.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_008.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_009.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_010.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_011.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_012.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_013.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_014.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_015.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_016.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_017.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_018.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_019.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_020.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_021.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_022.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_023.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_024.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_025.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_026.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_027.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_028.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_029.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_030.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_031.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_032.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_033.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_034.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_035.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_036.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_037.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_038.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_039.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_040.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_041.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_042.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_043.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_044.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_045.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_046.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_047.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_048.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_049.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_050.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_051.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_052.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_053.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_054.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_055.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_056.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_057.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_058.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\candidates\\candidate_059.png"
+    ],
+    "roi_samples": [
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_000.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_001.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_002.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_003.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_004.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_005.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_006.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_007.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_008.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_009.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_010.png",
+      "data\\events\\VID_20260713_155128_14BB133_MANUEL_KONTROL\\roi_samples\\roi_011.png"
+    ]
+  },
+  "timings": {
+    "decision_time": 4.4696,
+    "first_candidate_frame": 0,
+    "first_candidate_time_sec": 0.0,
+    "video_path": "video_kopya_plaka.mp4",
+    "frame_step": 2,
+    "roi": [
+      819,
+      480,
+      1171,
+      657
+    ]
+  },
+  "ocr_results": [
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8208,
+      "bbox_in_roi": [
+        124,
+        6,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 0,
+      "time_sec": 0.0,
+      "raw_text": "11",
+      "plate": "11",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6702,
+      "bbox_in_roi": [
+        11,
+        0,
+        308,
+        58
+      ]
+    },
+    {
+      "frame_index": 2,
+      "time_sec": 0.08,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6726,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 4,
+      "time_sec": 0.16,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6726,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 6,
+      "time_sec": 0.24,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6726,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 8,
+      "time_sec": 0.32,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6726,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 10,
+      "time_sec": 0.4,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6727,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 12,
+      "time_sec": 0.48,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6724,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 14,
+      "time_sec": 0.56,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6726,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 16,
+      "time_sec": 0.64,
+      "raw_text": "11",
+      "plate": "11",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6592,
+      "bbox_in_roi": [
+        11,
+        0,
+        313,
+        58
+      ]
+    },
+    {
+      "frame_index": 18,
+      "time_sec": 0.72,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6731,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 20,
+      "time_sec": 0.8,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.673,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 22,
+      "time_sec": 0.88,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5553,
+      "bbox_in_roi": [
+        11,
+        4,
+        307,
+        57
+      ]
+    },
+    {
+      "frame_index": 24,
+      "time_sec": 0.96,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5553,
+      "bbox_in_roi": [
+        11,
+        4,
+        307,
+        57
+      ]
+    },
+    {
+      "frame_index": 26,
+      "time_sec": 1.04,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5552,
+      "bbox_in_roi": [
+        11,
+        4,
+        307,
+        57
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7122,
+      "bbox_in_roi": [
+        114,
+        8,
+        209,
+        31
+      ]
+    },
+    {
+      "frame_index": 28,
+      "time_sec": 1.12,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6475,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 30,
+      "time_sec": 1.2,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6479,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 32,
+      "time_sec": 1.28,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6481,
+      "bbox_in_roi": [
+        11,
+        0,
+        307,
+        58
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "raw_text": "BB138",
+      "plate": "BB138",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7695,
+      "bbox_in_roi": [
+        126,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 34,
+      "time_sec": 1.36,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5366,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "raw_text": "BB138",
+      "plate": "BB138",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7694,
+      "bbox_in_roi": [
+        126,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 36,
+      "time_sec": 1.44,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5365,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7765,
+      "bbox_in_roi": [
+        127,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6785,
+      "bbox_in_roi": [
+        195,
+        2,
+        291,
+        35
+      ]
+    },
+    {
+      "frame_index": 38,
+      "time_sec": 1.52,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5366,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7772,
+      "bbox_in_roi": [
+        127,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6783,
+      "bbox_in_roi": [
+        195,
+        2,
+        291,
+        35
+      ]
+    },
+    {
+      "frame_index": 40,
+      "time_sec": 1.6,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5366,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.777,
+      "bbox_in_roi": [
+        127,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6632,
+      "bbox_in_roi": [
+        198,
+        2,
+        291,
+        35
+      ]
+    },
+    {
+      "frame_index": 42,
+      "time_sec": 1.68,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5365,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "14BB138",
+      "plate": "14BB138",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7763,
+      "bbox_in_roi": [
+        127,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6708,
+      "bbox_in_roi": [
+        198,
+        2,
+        293,
+        35
+      ]
+    },
+    {
+      "frame_index": 44,
+      "time_sec": 1.76,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5365,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 46,
+      "time_sec": 1.84,
+      "raw_text": "14BB1338",
+      "plate": "14BB1338",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7151,
+      "bbox_in_roi": [
+        119,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 46,
+      "time_sec": 1.84,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6707,
+      "bbox_in_roi": [
+        198,
+        2,
+        293,
+        35
+      ]
+    },
+    {
+      "frame_index": 46,
+      "time_sec": 1.84,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5364,
+      "bbox_in_roi": [
+        11,
+        5,
+        307,
+        55
+      ]
+    },
+    {
+      "frame_index": 48,
+      "time_sec": 1.92,
+      "raw_text": "14BB1338",
+      "plate": "14BB1338",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.7149,
+      "bbox_in_roi": [
+        119,
+        8,
+        209,
+        30
+      ]
+    },
+    {
+      "frame_index": 48,
+      "time_sec": 1.92,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6854,
+      "bbox_in_roi": [
+        198,
+        3,
+        293,
+        35
+      ]
+    },
+    {
+      "frame_index": 48,
+      "time_sec": 1.92,
+      "raw_text": "PlatePrediction(plate='', char_probs=None, region='Unknown', region_prob=None)",
+      "plate": "PLATEPREDICTIONPLATECHARPROBSNONEREGIONUNKNOWNREGIONPROBNONE",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5309,
+      "bbox_in_roi": [
+        11,
+        5,
+        309,
+        55
+      ]
+    },
+    {
+      "frame_index": 50,
+      "time_sec": 2.0,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8495,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 50,
+      "time_sec": 2.0,
+      "raw_text": "160_E",
+      "plate": "160E",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6185,
+      "bbox_in_roi": [
+        17,
+        0,
+        254,
+        44
+      ]
+    },
+    {
+      "frame_index": 52,
+      "time_sec": 2.08,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8496,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 54,
+      "time_sec": 2.16,
+      "raw_text": "14BR133",
+      "plate": "14BR133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8496,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 56,
+      "time_sec": 2.24,
+      "raw_text": "14BR133",
+      "plate": "14BR133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8496,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 58,
+      "time_sec": 2.32,
+      "raw_text": "14BR133",
+      "plate": "14BR133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8496,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 60,
+      "time_sec": 2.4,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8499,
+      "bbox_in_roi": [
+        122,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 68,
+      "time_sec": 2.72,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8643,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 70,
+      "time_sec": 2.8,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8648,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 72,
+      "time_sec": 2.88,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8657,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 74,
+      "time_sec": 2.96,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8657,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 76,
+      "time_sec": 3.04,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8657,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 78,
+      "time_sec": 3.12,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8659,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 80,
+      "time_sec": 3.2,
+      "raw_text": "14BB133",
+      "plate": "14BB133",
+      "confidence": 0.0,
+      "valid": true,
+      "candidate_score": 0.8659,
+      "bbox_in_roi": [
+        124,
+        8,
+        196,
+        30
+      ]
+    },
+    {
+      "frame_index": 82,
+      "time_sec": 3.28,
+      "raw_text": "114BB133",
+      "plate": "114BB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7446,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 84,
+      "time_sec": 3.36,
+      "raw_text": "114BB133",
+      "plate": "114BB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7446,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 86,
+      "time_sec": 3.44,
+      "raw_text": "114BB133",
+      "plate": "114BB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7446,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 86,
+      "time_sec": 3.44,
+      "raw_text": "1091",
+      "plate": "1091",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6952,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 88,
+      "time_sec": 3.52,
+      "raw_text": "114BB133",
+      "plate": "114BB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7446,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 88,
+      "time_sec": 3.52,
+      "raw_text": "1_91",
+      "plate": "191",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6954,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 90,
+      "time_sec": 3.6,
+      "raw_text": "114BB133",
+      "plate": "114BB133",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7446,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 90,
+      "time_sec": 3.6,
+      "raw_text": "1_91",
+      "plate": "191",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6954,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 92,
+      "time_sec": 3.68,
+      "raw_text": "114BB113",
+      "plate": "114BB113",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7438,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 92,
+      "time_sec": 3.68,
+      "raw_text": "1_91",
+      "plate": "191",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6953,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 94,
+      "time_sec": 3.76,
+      "raw_text": "114BB113",
+      "plate": "114BB113",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7438,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 94,
+      "time_sec": 3.76,
+      "raw_text": "1_91",
+      "plate": "191",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6952,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 96,
+      "time_sec": 3.84,
+      "raw_text": "114BB113",
+      "plate": "114BB113",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7432,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 96,
+      "time_sec": 3.84,
+      "raw_text": "1091",
+      "plate": "1091",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6949,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 98,
+      "time_sec": 3.92,
+      "raw_text": "114BB113",
+      "plate": "114BB113",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7433,
+      "bbox_in_roi": [
+        104,
+        8,
+        196,
+        31
+      ]
+    },
+    {
+      "frame_index": 98,
+      "time_sec": 3.92,
+      "raw_text": "1_91",
+      "plate": "191",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6945,
+      "bbox_in_roi": [
+        17,
+        6,
+        244,
+        55
+      ]
+    },
+    {
+      "frame_index": 100,
+      "time_sec": 4.0,
+      "raw_text": "94EBB",
+      "plate": "94EBB",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7047,
+      "bbox_in_roi": [
+        101,
+        7,
+        205,
+        31
+      ]
+    },
+    {
+      "frame_index": 100,
+      "time_sec": 4.0,
+      "raw_text": "V1",
+      "plate": "V1",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5776,
+      "bbox_in_roi": [
+        9,
+        0,
+        329,
+        54
+      ]
+    },
+    {
+      "frame_index": 102,
+      "time_sec": 4.08,
+      "raw_text": "94EBB",
+      "plate": "94EBB",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7047,
+      "bbox_in_roi": [
+        101,
+        7,
+        205,
+        31
+      ]
+    },
+    {
+      "frame_index": 102,
+      "time_sec": 4.08,
+      "raw_text": "018_1",
+      "plate": "0181",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.5923,
+      "bbox_in_roi": [
+        9,
+        0,
+        329,
+        55
+      ]
+    },
+    {
+      "frame_index": 104,
+      "time_sec": 4.16,
+      "raw_text": "94EEB",
+      "plate": "94EEB",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7052,
+      "bbox_in_roi": [
+        101,
+        7,
+        205,
+        31
+      ]
+    },
+    {
+      "frame_index": 104,
+      "time_sec": 4.16,
+      "raw_text": "V18_00",
+      "plate": "V1800",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6068,
+      "bbox_in_roi": [
+        9,
+        0,
+        329,
+        56
+      ]
+    },
+    {
+      "frame_index": 106,
+      "time_sec": 4.24,
+      "raw_text": "94EBB__3",
+      "plate": "94EBB3",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7053,
+      "bbox_in_roi": [
+        101,
+        7,
+        205,
+        31
+      ]
+    },
+    {
+      "frame_index": 106,
+      "time_sec": 4.24,
+      "raw_text": "V18_00",
+      "plate": "V1800",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.6067,
+      "bbox_in_roi": [
+        9,
+        0,
+        329,
+        56
+      ]
+    },
+    {
+      "frame_index": 108,
+      "time_sec": 4.32,
+      "raw_text": "94EBB__3",
+      "plate": "94EBB3",
+      "confidence": 0.0,
+      "valid": false,
+      "candidate_score": 0.7053,
+      "bbox_in_roi": [
+        101,
+        7,
+        205,
+        31
+      ]
+    }
+  ]
+}
