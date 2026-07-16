@@ -38,4 +38,5 @@ tmp/
 
 # İşletim sistemi
 .DS_Store
-Thumbs.db
+Thumbs.dbdata/events/
+data/logs/plate_events.csv

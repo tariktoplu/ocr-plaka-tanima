@@ -22,6 +22,16 @@ from app.voting.plate_voter import PlateDecision
 from app.voting.plate_voter import PlateVoter
 
 
+PREVIEW_WINDOW_NAME = "Video ANPR"
+PLATE_PANEL_X = 14
+PLATE_PANEL_Y = 18
+PLATE_PANEL_W = 390
+PLATE_PANEL_HEADER_H = 42
+PLATE_PANEL_ROW_H = 28
+PLATE_PANEL_VISIBLE_ROWS = 5
+PLATE_PANEL_SCROLL_W = 10
+
+
 @dataclass
 class VehicleSession:
     session_id: int
@@ -38,6 +48,7 @@ class VehicleSession:
     debug_candidates: list = field(default_factory=list)
     debug_rois: list = field(default_factory=list)
     ocr_results: list = field(default_factory=list)
+    panel_entry_index: int | None = None
 
 
 def main() -> None:
@@ -91,6 +102,7 @@ def main() -> None:
     exact_valid_counts = Counter()
     rolling_votes = deque()
     vehicle_sessions: list[tuple[VehicleSession, Path, PlateDecision]] = []
+    plate_panel_entries: list[PlateDecision] = []
     active_session: VehicleSession | None = None
     next_session_id = 1
     present_streak = 0
@@ -102,6 +114,11 @@ def main() -> None:
     soft_lock_frame_index = None
     plate_track = None
     event_open_frame = None
+    plate_panel_state = {"scroll": 0, "entry_count": 0, "visible_rows": PLATE_PANEL_VISIBLE_ROWS, "panel_h": 0}
+
+    if args.preview:
+        cv2.namedWindow(PREVIEW_WINDOW_NAME, cv2.WINDOW_NORMAL)
+        cv2.setMouseCallback(PREVIEW_WINDOW_NAME, on_preview_mouse, plate_panel_state)
 
     while True:
         ok, frame = cap.read()
@@ -193,6 +210,7 @@ def main() -> None:
                 if active_session is not None:
                     active_session.valid_counts[result.plate] += 1
                     active_session.rolling_votes.append((frame_index, result.plate))
+                    update_live_plate_panel(active_session, plate_panel_entries, args)
                 else:
                     exact_valid_counts[result.plate] += 1
                 abs_bbox = absolute_bbox(roi, candidate.bbox_in_roi, frame)
@@ -225,6 +243,7 @@ def main() -> None:
             switch_plate = should_switch_vehicle_session(active_session, frame_index, fps, args)
             if switch_plate:
                 event_dir, decision = close_vehicle_session(active_session, storage, video_path, args, fps, rois, start, frame_index)
+                finalize_plate_panel_entry(active_session, decision, plate_panel_entries)
                 vehicle_sessions.append((active_session, event_dir, decision))
                 print(
                     f"Vehicle session {active_session.session_id} closed @ frame {frame_index}: "
@@ -257,8 +276,16 @@ def main() -> None:
                 preview_decision = make_soft_decision(exact_valid_counts, soft_lock_plate, voter)
             else:
                 preview_decision = make_count_decision(Counter(plate for _, plate in rolling_votes), "ROLLING")
-            preview = draw_preview(frame, rois, frame_valid_boxes, preview_decision, quality_candidates if args.show_candidates else [])
-            cv2.imshow("Video ANPR", preview)
+            preview = draw_preview(
+                frame,
+                rois,
+                frame_valid_boxes,
+                preview_decision,
+                quality_candidates if args.show_candidates else [],
+                plate_panel_entries if args.vehicle_sessions else None,
+                plate_panel_state,
+            )
+            cv2.imshow(PREVIEW_WINDOW_NAME, preview)
             key = cv2.waitKey(1) & 0xFF
             if key in (ord("q"), ord("Q"), 27):
                 break
@@ -270,6 +297,7 @@ def main() -> None:
 
         if args.vehicle_sessions and active_session is not None and absent_streak >= args.exit_frames:
             event_dir, decision = close_vehicle_session(active_session, storage, video_path, args, fps, rois, start, frame_index)
+            finalize_plate_panel_entry(active_session, decision, plate_panel_entries)
             vehicle_sessions.append((active_session, event_dir, decision))
             print(f"Vehicle session {active_session.session_id} closed @ frame {frame_index}: {decision.plate or '-'} ({decision.votes}/{decision.total_valid_votes})")
             active_session = None
@@ -282,6 +310,7 @@ def main() -> None:
     if args.vehicle_sessions:
         if active_session is not None:
             event_dir, decision = close_vehicle_session(active_session, storage, video_path, args, fps, rois, start, frame_index)
+            finalize_plate_panel_entry(active_session, decision, plate_panel_entries)
             vehicle_sessions.append((active_session, event_dir, decision))
             print(f"Vehicle session {active_session.session_id} closed @ video end: {decision.plate or '-'} ({decision.votes}/{decision.total_valid_votes})")
 
@@ -367,6 +396,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--enter-frames", type=int, default=2, help="Consecutive processed frames with candidates required to start a vehicle session.")
     parser.add_argument("--exit-frames", type=int, default=10, help="Consecutive processed frames without candidates required to close a vehicle session.")
     parser.add_argument("--min-session-valid-votes", type=int, default=1, help="Minimum valid OCR votes required for a readable session result.")
+    parser.add_argument("--approve-session-min-votes", type=int, default=20, help="Minimum top-plate votes required to approve a vehicle session.")
+    parser.add_argument("--approve-session-min-ratio", type=float, default=0.75, help="Minimum top-plate vote ratio required to approve a vehicle session.")
+    parser.add_argument("--panel-min-votes", type=int, default=3, help="Minimum top-plate votes required before showing an active plate in the preview panel.")
+    parser.add_argument("--panel-min-ratio", type=float, default=0.60, help="Minimum top-plate vote ratio required before showing an active plate in the preview panel.")
     parser.add_argument("--session-lock-votes", type=int, default=8, help="Votes required before a session has a stable plate identity.")
     parser.add_argument("--session-switch-votes", type=int, default=6, help="Recent votes for a different plate required to split a vehicle session.")
     parser.add_argument("--session-switch-ratio", type=float, default=0.65, help="Recent vote ratio for a different plate required to split a vehicle session.")
@@ -484,6 +517,48 @@ def make_count_decision(counts: Counter, status: str) -> PlateDecision:
     )
 
 
+def make_session_decision(counts: Counter, args: argparse.Namespace) -> PlateDecision:
+    if sum(counts.values()) < args.min_session_valid_votes:
+        return PlateDecision("", "OKUNAMADI", 0.0, 0, sum(counts.values()), dict(counts))
+
+    decision = make_count_decision(counts, "MANUEL_KONTROL")
+    if (
+        decision.votes >= args.approve_session_min_votes
+        and decision.confidence >= args.approve_session_min_ratio
+    ):
+        decision.status = "ONAYLANDI"
+    return decision
+
+
+def update_live_plate_panel(session: VehicleSession, entries: list[PlateDecision], args: argparse.Namespace) -> None:
+    decision = make_count_decision(session.valid_counts, "AKTIF")
+    if not decision.plate:
+        return
+    if decision.votes < args.panel_min_votes or decision.confidence < args.panel_min_ratio:
+        return
+
+    if session.panel_entry_index is None:
+        session.panel_entry_index = len(entries)
+        entries.append(decision)
+        return
+
+    if 0 <= session.panel_entry_index < len(entries):
+        entries[session.panel_entry_index] = decision
+
+
+def finalize_plate_panel_entry(session: VehicleSession, decision: PlateDecision, entries: list[PlateDecision]) -> None:
+    if not decision.plate:
+        return
+
+    if session.panel_entry_index is None:
+        session.panel_entry_index = len(entries)
+        entries.append(decision)
+        return
+
+    if 0 <= session.panel_entry_index < len(entries):
+        entries[session.panel_entry_index] = decision
+
+
 def should_switch_vehicle_session(session: VehicleSession, frame_index: int, fps: float, args: argparse.Namespace) -> str:
     if sum(session.valid_counts.values()) < args.session_lock_votes:
         return ""
@@ -553,10 +628,7 @@ def close_vehicle_session(
 ) -> tuple[Path, PlateDecision]:
     session.end_frame = frame_index
     session.end_time_sec = round(frame_index / max(fps, 1), 3)
-    if sum(session.valid_counts.values()) < args.min_session_valid_votes:
-        decision = PlateDecision("", "OKUNAMADI", 0.0, 0, sum(session.valid_counts.values()), dict(session.valid_counts))
-    else:
-        decision = make_count_decision(session.valid_counts, "MANUEL_KONTROL")
+    decision = make_session_decision(session.valid_counts, args)
 
     event_id = "VID_" + datetime.now().strftime("%Y%m%d_%H%M%S") + f"_S{session.session_id:03d}"
     session_duration = max(0.0, (session.end_frame - session.start_frame) / max(fps, 1))
@@ -574,6 +646,8 @@ def close_vehicle_session(
         "enter_frames": args.enter_frames,
         "exit_frames": args.exit_frames,
         "min_session_valid_votes": args.min_session_valid_votes,
+        "approve_session_min_votes": args.approve_session_min_votes,
+        "approve_session_min_ratio": args.approve_session_min_ratio,
         "session_lock_votes": args.session_lock_votes,
         "session_switch_votes": args.session_switch_votes,
         "session_switch_ratio": args.session_switch_ratio,
@@ -717,7 +791,7 @@ def clamp_bbox(bbox: tuple[int, int, int, int], frame) -> tuple[int, int, int, i
     return max(0, x1), max(0, y1), min(w, x2), min(h, y2)
 
 
-def draw_preview(frame, rois, valid_boxes, decision, detector_candidates=None):
+def draw_preview(frame, rois, valid_boxes, decision, detector_candidates=None, panel_entries=None, panel_state=None):
     output = frame.copy()
     for roi in rois:
         x1, y1, x2, y2 = clamp_roi(roi, frame)
@@ -731,10 +805,121 @@ def draw_preview(frame, rois, valid_boxes, decision, detector_candidates=None):
         color = (0, 255, 0) if source == "ocr" else (0, 180, 255)
         cv2.rectangle(output, (x1, y1), (x2, y2), color, 2)
         cv2.putText(output, plate, (x1, max(20, y1 - 6)), cv2.FONT_HERSHEY_SIMPLEX, 0.7, color, 2, cv2.LINE_AA)
-    label = f"{decision.status} {decision.plate or '-'} {decision.confidence:.2f}"
-    cv2.putText(output, label, (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 4, cv2.LINE_AA)
-    cv2.putText(output, label, (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (255, 255, 255), 2, cv2.LINE_AA)
+    draw_plate_panel(output, decision, panel_entries, panel_state)
     return output
+
+
+def on_preview_mouse(event, x, y, flags, param) -> None:
+    wheel_event = getattr(cv2, "EVENT_MOUSEWHEEL", -1)
+    if event != wheel_event or not isinstance(param, dict):
+        return
+
+    panel_h = int(param.get("panel_h", PLATE_PANEL_HEADER_H + PLATE_PANEL_VISIBLE_ROWS * PLATE_PANEL_ROW_H))
+    inside_panel = PLATE_PANEL_X <= x <= PLATE_PANEL_X + PLATE_PANEL_W and PLATE_PANEL_Y <= y <= PLATE_PANEL_Y + panel_h
+    if not inside_panel:
+        return
+
+    try:
+        delta = cv2.getMouseWheelDelta(flags)
+    except AttributeError:
+        delta = flags
+    direction = 1 if delta > 0 else -1
+    max_scroll = max(0, int(param.get("entry_count", 0)) - int(param.get("visible_rows", PLATE_PANEL_VISIBLE_ROWS)))
+    param["scroll"] = max(0, min(max_scroll, int(param.get("scroll", 0)) + direction))
+
+
+def draw_plate_panel(output, current_decision, panel_entries=None, panel_state=None) -> None:
+    entries = list(panel_entries or [])
+    if not panel_entries and current_decision.plate and (
+        not entries
+        or entries[-1].plate != current_decision.plate
+        or entries[-1].status != current_decision.status
+    ):
+        entries.append(current_decision)
+
+    panel_x = PLATE_PANEL_X
+    panel_y = PLATE_PANEL_Y
+    panel_w = PLATE_PANEL_W
+    row_h = PLATE_PANEL_ROW_H
+    visible_rows = PLATE_PANEL_VISIBLE_ROWS
+    max_scroll = max(0, len(entries) - visible_rows)
+    scroll = 0
+    if panel_state is not None:
+        scroll = max(0, min(max_scroll, int(panel_state.get("scroll", 0))))
+        panel_state["scroll"] = scroll
+        panel_state["entry_count"] = len(entries)
+        panel_state["visible_rows"] = visible_rows
+
+    start_index = max(0, len(entries) - visible_rows - scroll)
+    visible_entries = entries[start_index:start_index + visible_rows]
+    panel_h = PLATE_PANEL_HEADER_H + max(1, visible_rows) * row_h
+    if panel_state is not None:
+        panel_state["panel_h"] = panel_h
+
+    overlay = output.copy()
+    cv2.rectangle(overlay, (panel_x, panel_y), (panel_x + panel_w, panel_y + panel_h), (20, 20, 20), -1)
+    cv2.addWeighted(overlay, 0.58, output, 0.42, 0, output)
+    cv2.rectangle(output, (panel_x, panel_y), (panel_x + panel_w, panel_y + panel_h), (230, 230, 230), 1)
+
+    cv2.putText(output, "Okunan Plakalar", (panel_x + 12, panel_y + 25), cv2.FONT_HERSHEY_SIMPLEX, 0.62, (255, 255, 255), 2, cv2.LINE_AA)
+
+    if not visible_entries:
+        cv2.putText(output, "Plaka bekleniyor", (panel_x + 12, panel_y + 56), cv2.FONT_HERSHEY_SIMPLEX, 0.52, (210, 210, 210), 1, cv2.LINE_AA)
+        return
+
+    for offset, decision in enumerate(visible_entries):
+        number = start_index + offset + 1
+        y = panel_y + 54 + offset * row_h
+        status = short_status(decision.status)
+        ratio = int(round(decision.confidence * 100))
+        text = f"{number}. plaka  {decision.plate}  %{ratio}  {status}  {decision.votes}/{decision.total_valid_votes}"
+        color = status_color(decision.status)
+        cv2.putText(output, text, (panel_x + 12, y), cv2.FONT_HERSHEY_SIMPLEX, 0.50, color, 1, cv2.LINE_AA)
+
+    draw_panel_scrollbar(output, len(entries), visible_rows, scroll, panel_h)
+
+
+def draw_panel_scrollbar(output, entry_count: int, visible_rows: int, scroll: int, panel_h: int) -> None:
+    if entry_count <= visible_rows:
+        return
+
+    track_x1 = PLATE_PANEL_X + PLATE_PANEL_W - PLATE_PANEL_SCROLL_W - 7
+    track_x2 = track_x1 + PLATE_PANEL_SCROLL_W
+    track_y1 = PLATE_PANEL_Y + PLATE_PANEL_HEADER_H
+    track_y2 = PLATE_PANEL_Y + panel_h - 8
+    cv2.rectangle(output, (track_x1, track_y1), (track_x2, track_y2), (70, 70, 70), -1)
+
+    track_h = max(1, track_y2 - track_y1)
+    thumb_h = max(18, int(track_h * visible_rows / max(entry_count, 1)))
+    max_scroll = max(1, entry_count - visible_rows)
+    # scroll=0 means newest rows at the bottom, so the thumb starts at the bottom.
+    thumb_y2 = track_y2 - int((track_h - thumb_h) * scroll / max_scroll)
+    thumb_y1 = thumb_y2 - thumb_h
+    cv2.rectangle(output, (track_x1, thumb_y1), (track_x2, thumb_y2), (220, 220, 220), -1)
+
+
+def short_status(status: str) -> str:
+    if status.startswith("S") and status[1:].isdigit():
+        return "AKTIF"
+    if status == "ONAYLANDI":
+        return "ONAY"
+    if status == "MANUEL_KONTROL":
+        return "MANUEL"
+    if status == "OKUNAMADI":
+        return "YOK"
+    return status
+
+
+def status_color(status: str) -> tuple[int, int, int]:
+    if status.startswith("S") and status[1:].isdigit():
+        return (255, 255, 255)
+    if status == "ONAYLANDI":
+        return (80, 255, 80)
+    if status == "MANUEL_KONTROL":
+        return (0, 220, 255)
+    if status == "OKUNAMADI":
+        return (170, 170, 170)
+    return (235, 235, 235)
 
 
 if __name__ == "__main__":
