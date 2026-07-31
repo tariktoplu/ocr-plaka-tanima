@@ -15,6 +15,7 @@ __pycache__/
 # Gizli ayarlar
 .env
 .env.*
+!.env.example
 
 # Video ve büyük medya dosyaları
 *.mp4
@@ -38,7 +39,8 @@ tmp/
 
 # İşletim sistemi
 .DS_Store
-Thumbs.dbdata/events/
+Thumbs.db
+data/events/
 data/logs/plate_events.csv
 
 

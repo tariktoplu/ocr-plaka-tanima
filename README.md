@@ -1,6 +1,18 @@
-# Virtual Line ANPR
+# ocr-plaka-tanima
 
-RTSP canlı görüntü üzerinden çalışan, Hikvision ISAPI/smart event kullanmayan sade ANPR projesidir. Araç olayı program içindeki sanal çizgi etrafındaki hareketle tetiklenir. Plaka arama tüm görüntüde değil, çizginin üstündeki küçük `plate_search_roi` içinde yapılır.
+OpenCV ve OCR tabanli plaka tanima projesi. Sistem MP4 video veya RTSP kamera akisi uzerinde secilen ROI icinde plaka adaylarini bulur, OCR ile okur, coklu kare oylamasi yapar ve sonucu event olarak kaydeder.
+
+## Ozellikler
+
+- MP4 video uzerinden test
+- Hikvision/RTSP kamera akisi icin canli pipeline
+- Elle ROI secimi veya komuttan ROI verme
+- OpenCV tabanli plaka aday tespiti
+- `fast-plate-ocr` ile OCRp
+- Cok kareli voting ve karar mantigi
+- Canli preview uzerinde ROI, plaka kutusu ve okunan plakalar paneli
+- Event JSON, CSV ve debug crop kaydi
+- Video altyazisi/renkli overlay gibi yanlis adaylari azaltmak icin kalite filtreleri
 
 ## Kurulum
 
@@ -12,51 +24,76 @@ python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python -m pip install --no-deps fast-plate-ocr
-copy .env.example .env
 ```
 
-OpenCV pencere hatası alırsan mevcut paketi kaldırıp GUI destekli 4.x sürümü kur:
+CMD:
+
+```bat
+.venv\Scripts\activate.bat
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install --no-deps fast-plate-ocr
+```
+
+OpenCV pencere hatasi alirsan GUI destekli OpenCV paketini kur:
 
 ```powershell
-python -m pip uninstall -y opencv-python opencv-python-headless
+python -m pip uninstall -y opencv-python opencv-python-headless opencv-contrib-python opencv-contrib-python-headless
 python -m pip install "opencv-python>=4.8,<5"
 python -m pip install --no-deps fast-plate-ocr
 ```
 
-`.env` dosyasını açıp gerçek kamera adresini yaz:
+## MP4 Test
+
+Interaktif ROI secimi ve canli preview:
+
+```powershell
+python tools/process_video.py --video youtube.mp4 --select-roi --preview --frame-step 2 --min-candidate-score 0.35 --max-candidates-per-frame 2 --no-ocr-variants
+```
+
+ROI koordinatlarini komuttan vermek:
+
+```powershell
+python tools/process_video.py --video youtube.mp4 --roi 14 635 1888 1049 --preview --frame-step 2 --min-candidate-score 0.35 --max-candidates-per-frame 2 --no-ocr-variants
+```
+
+Video overlay/yazi bolgeleri yanlis plaka adayi olursa:
+
+```powershell
+python tools/process_video.py --video youtube.mp4 --select-roi --preview --frame-step 2 --min-candidate-score 0.35 --max-candidates-per-frame 2 --no-ocr-variants --max-green-ratio 0.08
+```
+
+FPS dusukse daha hizli test:
+
+```powershell
+python tools/process_video.py --video youtube.mp4 --select-roi --preview --frame-step 3 --min-candidate-score 0.35 --max-candidates-per-frame 1 --no-ocr-variants
+```
+
+## Canli Kamera
+
+`.env` dosyasi olustur:
+
+```powershell
+copy .env.example .env
+```
+
+`.env` icine RTSP adresini yaz:
 
 ```env
 RTSP_URL=rtsp://username:password@192.168.12.50:554/Streaming/Channels/101
 ```
 
-Gerçek şifre kod içine yazılmaz.
-
-## Ayarlar
-
-Ana ayar dosyası: `config/settings.yaml`
-
-Önemli bölümler:
-
-- `camera`: RTSP env adı, varsayılan FPS, reconnect bekleme süresi.
-- `virtual_line`: sanal çizgi koordinatları, trigger band yüksekliği, hareket eşiği ve cooldown.
-- `plate_search_roi`: çizgiye göre plaka arama alanı. ROI çizginin üstünde hesaplanır.
-- `event`: olay süresi, kullanılacak maksimum frame ve OCR çağrı sınırları.
-- `ocr`: fast-plate-ocr model adı ve voting eşikleri.
-- `output`: event JSON, CSV, best crop ve debug crop kayıt ayarları.
-
-## RTSP Test
+RTSP baglanti testi:
 
 ```powershell
 python tools/test_rtsp.py
 ```
 
-Beklenen çıktı:
+Ana canli uygulama:
 
-```text
-RTSP OK: 3632x1632 @ 15.0 fps
+```powershell
+python main.py
 ```
-
-Bir pencere açılır ve kameradan alınan kare gösterilir.
 
 ## Kalibrasyon
 
@@ -64,129 +101,69 @@ Bir pencere açılır ve kameradan alınan kare gösterilir.
 python tools/calibrate_virtual_line.py
 ```
 
-Klavye:
+Kisayollar:
 
-- `W/S`: çizgiyi yukarı/aşağı taşı
-- `A/D`: çizgi x aralığını daralt/genişlet
-- `I/K`: ROI üst offset değerini değiştir
-- `U/O`: ROI alt offset değerini değiştir
-- `J/L`: ROI side margin değerini değiştir
-- `ENTER`: terminale YAML formatında değerleri yazdır
-- `Q` veya `ESC`: çıkış
+- `W/S`: cizgiyi yukari/asagi tasi
+- `A/D`: cizgi x araligini daralt/genislet
+- `I/K`: ROI ust offset degerini degistir
+- `U/O`: ROI alt offset degerini degistir
+- `J/L`: ROI side margin degerini degistir
+- `ENTER`: YAML degerlerini terminale yazdir
+- `Q` veya `ESC`: cikis
 
-Terminale yazdırılan `virtual_line` ve `plate_search_roi` değerlerini `config/settings.yaml` içine taşıyabilirsin.
+## Ayarlar
 
-## Ana Program
-
-```powershell
-python main.py
-```
-
-## MP4 Video Test
-
-Canlı kamera yerine proje klasöründeki MP4 dosyasını işlemek için:
-
-```powershell
-python tools/process_video.py --video video_kopya_plaka.mp4 --select-roi --preview
-```
-
-Açılan ilk karede plakanın görüneceği sarı arama bölgesini mouse ile seç, `ENTER` ile onayla. Araç videoda o bölgeye geldiğinde plaka ölçülerine uygun adaylar OCR'a gönderilir.
-
-Birden fazla ROI seçebilirsin:
-
-- Mouse sol tuş sürükle-bırak: yeni ROI ekle
-- `U`: son ROI'yi sil
-- `C`: tüm ROI'leri temizle
-- `ENTER`: seçimi onayla
-- `ESC` veya `Q`: iptal
-
-ROI koordinatlarını biliyorsan interaktif seçim yerine doğrudan verebilirsin:
-
-```powershell
-python tools/process_video.py --video video_kopya_plaka.mp4 --roi 0 250 360 380 --preview
-```
-
-Birden fazla ROI'yi komuttan vermek için `--roi` parametresini tekrar kullan:
-
-```powershell
-python tools/process_video.py --video video_kopya_plaka.mp4 --roi 0 250 360 380 --roi 700 450 1200 680 --preview
-```
-
-Sonuçlar yine `data/events/VID_...` klasörüne `event.json`, `best_plate.png`, candidate crop'ları ve ROI örnekleriyle kaydedilir.
-
-Kalite filtreli test için:
-
-```powershell
-python tools/process_video.py --video video_kopya_plaka.mp4 --select-roi --preview --frame-step 1 --min-candidate-score 0.25 --max-candidates-per-frame 4
-```
-
-Bu modda sadece yeterli boyut, netlik, karakter kenarı yoğunluğu ve düşük kırmızı ışık oranına sahip candidate'lar OCR'a gönderilir. İlk candidate görüldükten sonra varsayılan olarak 1.8 saniyelik OCR penceresi kullanılır; plaka kilitlenirse preview devam eder ama yeni OCR sonuçları kilidi bozmaz.
-
-Canlı pencerede sanal çizgi, trigger band, plate search ROI, motion score ve son karar görünür.
-
-Klavye:
-
-- `Q` veya `ESC`: çıkış
-- `S`: manuel event başlat
-- `D`: debug crop kaydını aç/kapat
-
-Varsayılan modda event, sarı plate search ROI içinde plaka ölçülerine uygun aday birkaç kare üst üste görüldüğünde başlar. Sistem RAM'deki kareleri ve kısa canlı pencereyi işler, ROI içinde plaka adayları bulur, OCR yapar, voting ile karar verir ve sonucu kaydeder.
-
-Beklenen terminal çıktısı:
+Ana ayar dosyasi:
 
 ```text
-ANPR RESULT
-Plate: 34YR8255
-Status: ONAYLANDI
-Votes: 4/5
-Confidence: 0.96
-Frames used: 8
-OCR calls: 12
-Decision time: 1.12 sec
-Event folder: data\events\EVT_YYYYMMDD_HHMMSS_34YR8255_ONAYLANDI
+config/settings.yaml
 ```
 
-`ONAYLANDI` durumunda terminale ayrıca şunu yazar:
+Onemli bolumler:
+
+- `camera`: RTSP env adi, FPS ve reconnect ayarlari
+- `virtual_line`: sanal cizgi ve hareket tetikleme ayarlari
+- `plate_search_roi`: plaka arama ROI ayarlari
+- `event`: event suresi, frame ve OCR limitleri
+- `ocr`: model adi ve voting esikleri
+- `output`: JSON, CSV ve debug crop kayit ayarlari
+
+## Cikti Dosyalari
+
+Uretilen event, log, video ve debug ciktilari GitHub'a eklenmez. Bunlar `.gitignore` ile disarida tutulur:
+
+- `data/events/`
+- `data/logs/plate_events.csv`
+- `*.mp4`, `*.avi`, `*.mov`, `*.mkv`
+- model dosyalari: `*.pt`, `*.pth`, `*.onnx`, `*.engine`
+
+## Klasor Yapisi
 
 ```text
-BARRIER OPEN REQUESTED: 34YR8255 | EVT_YYYYMMDD_HHMMSS
-```
-
-`MANUEL_KONTROL` ve `OKUNAMADI` durumlarında bariyer çağrısı yapılmaz.
-
-## Klasör Yapısı
-
-```text
-yeni_proje/
+ocr-plaka-tanima/
   main.py
   requirements.txt
   README.md
-  .env.example
-  config/settings.yaml
+  config/
+    settings.yaml
   app/
-    camera/        RTSP okuma ve RAM frame buffer
-    trigger/       Sanal çizgi ve motion trigger
-    detection/     ROI içinde OpenCV plaka aday dedektörü
-    ocr/           fast_plate_ocr wrapper
-    voting/        Çok kareli plaka oylama
-    pipeline/      Ana canlı akış
-    storage/       event.json, crop ve CSV kayıtları
-    actions/       Bariyer kontrol stub
-    ui/            Canlı overlay
-  data/
-    events/        Event klasörleri
-    debug/         Opsiyonel debug alanı
-    crops/         Opsiyonel crop alanı
-    logs/          plate_events.csv
+    camera/
+    trigger/
+    detection/
+    ocr/
+    voting/
+    pipeline/
+    storage/
+    actions/
+    ui/
   tools/
+    process_video.py
     test_rtsp.py
     calibrate_virtual_line.py
 ```
 
-## Sorun Giderme
+## Notlar
 
-- RTSP açılmıyorsa `.env` içindeki `RTSP_URL` değerini, kamera IP erişimini ve kullanıcı/şifreyi kontrol et.
-- Pencere açılıyor ama tetikleme olmuyorsa `motion_threshold` değerini düşür veya `min_motion_area` değerini azalt.
-- Çok sık event oluşuyorsa `cooldown_seconds`, `motion_threshold` veya `min_motion_area` değerini artır.
-- Plaka bulunmuyorsa önce `tools/calibrate_virtual_line.py` ile çizgi ve ROI değerlerini sahaya göre ayarla.
-- OCR yavaşsa `max_frames_per_event`, `max_candidates_per_frame` ve `max_total_ocr_calls` değerlerini düşür.
+- Gercek sifre veya kamera URL'si repoya yazilmaz.
+- Test videolari boyut nedeniyle repoya eklenmez; ayni isimde lokal dosya ile test edilir.
+- OpenCV preview kullanmak icin `opencv-python-headless` degil GUI destekli `opencv-python` kurulmalidir.

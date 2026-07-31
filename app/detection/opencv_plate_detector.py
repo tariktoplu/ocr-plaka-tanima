@@ -17,6 +17,7 @@ class PlateCandidate:
     aspect_ratio: float = 0.0
     edge_density: float = 0.0
     red_ratio: float = 0.0
+    green_ratio: float = 0.0
 
 
 class OpenCVPlateDetector:
@@ -98,6 +99,8 @@ class OpenCVPlateDetector:
         red_mask_1 = cv2.inRange(hsv, (0, 80, 80), (12, 255, 255))
         red_mask_2 = cv2.inRange(hsv, (165, 80, 80), (179, 255, 255))
         red_ratio = float((cv2.bitwise_or(red_mask_1, red_mask_2) > 0).mean())
+        green_mask = cv2.inRange(hsv, (35, 70, 70), (90, 255, 255))
+        green_ratio = float((green_mask > 0).mean())
         edge_density = float((cv2.Canny(crop_gray, 80, 180) > 0).mean())
         aspect_ratio = (x2 - x1) / max(1, y2 - y1)
         ratio_score = 1.0 - min(abs((w / max(1, h)) - 4.2) / 4.2, 1.0)
@@ -120,6 +123,7 @@ class OpenCVPlateDetector:
             aspect_ratio=float(aspect_ratio),
             edge_density=edge_density,
             red_ratio=red_ratio,
+            green_ratio=green_ratio,
         )
 
     def _nms(self, candidates: list[PlateCandidate], iou_threshold: float = 0.35) -> list[PlateCandidate]:

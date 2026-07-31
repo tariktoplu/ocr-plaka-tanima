@@ -100,9 +100,17 @@ def main() -> None:
     first_candidate_frame = None
     min_score = float(args.min_candidate_score)
     exact_valid_counts = Counter()
+    panel_valid_counts = Counter()
     rolling_votes = deque()
     vehicle_sessions: list[tuple[VehicleSession, Path, PlateDecision]] = []
     plate_panel_entries: list[PlateDecision] = []
+    plate_panel_recent_frames: dict[str, int] = {}
+    pending_panel_decision: PlateDecision | None = None
+    active_panel_entry_index: int | None = None
+    active_panel_confirmed = False
+    active_panel_plate = ""
+    panel_dirty = False
+    panel_switch_counts = Counter()
     active_session: VehicleSession | None = None
     next_session_id = 1
     present_streak = 0
@@ -158,14 +166,14 @@ def main() -> None:
         ]
         quality_candidates.sort(key=lambda item: quality_rank(item[2]), reverse=True)
 
-        if args.vehicle_sessions:
-            if quality_candidates:
-                present_streak += 1
-                absent_streak = 0
-            else:
-                absent_streak += 1
-                present_streak = 0
+        if quality_candidates:
+            present_streak += 1
+            absent_streak = 0
+        else:
+            absent_streak += 1
+            present_streak = 0
 
+        if args.vehicle_sessions:
             if active_session is None and present_streak >= args.enter_frames:
                 active_session = VehicleSession(
                     session_id=next_session_id,
@@ -213,6 +221,30 @@ def main() -> None:
                     update_live_plate_panel(active_session, plate_panel_entries, args)
                 else:
                     exact_valid_counts[result.plate] += 1
+                    if active_panel_confirmed and active_panel_plate and result.plate != active_panel_plate:
+                        if pending_panel_decision is not None:
+                            plate_panel_recent_frames[pending_panel_decision.plate] = frame_index
+                        pending_panel_decision = None
+                        panel_valid_counts.clear()
+                        active_panel_entry_index = None
+                        active_panel_confirmed = False
+                        active_panel_plate = result.plate
+                    elif not active_panel_plate:
+                        active_panel_plate = result.plate
+                    elif not active_panel_confirmed and result.plate != active_panel_plate:
+                        panel_switch_counts[result.plate] += 1
+                        if panel_switch_counts[result.plate] >= args.panel_switch_votes:
+                            if active_panel_entry_index is not None:
+                                remove_panel_entry(plate_panel_entries, active_panel_entry_index)
+                            pending_panel_decision = None
+                            panel_valid_counts.clear()
+                            active_panel_entry_index = None
+                            active_panel_plate = result.plate
+                            panel_switch_counts.clear()
+                    elif result.plate == active_panel_plate:
+                        panel_switch_counts.clear()
+                    panel_valid_counts[result.plate] += 1
+                    panel_dirty = True
                 abs_bbox = absolute_bbox(roi, candidate.bbox_in_roi, frame)
                 frame_valid_boxes.append((abs_bbox, result.plate, "ocr"))
                 plate_track = make_plate_track(frame, abs_bbox, result.plate)
@@ -238,6 +270,66 @@ def main() -> None:
         prune_rolling_votes(rolling_votes, frame_index, fps, args.voting_window_seconds)
         if active_session is not None:
             prune_rolling_votes(active_session.rolling_votes, frame_index, fps, max(args.voting_window_seconds, args.session_identity_window_seconds))
+
+        if not args.vehicle_sessions and (panel_dirty or (panel_valid_counts and absent_streak >= args.exit_frames)):
+            live_panel_decision = make_count_decision(panel_valid_counts, "AKTIF")
+            if (
+                active_panel_plate
+                and live_panel_decision.plate
+                and live_panel_decision.plate != active_panel_plate
+                and not active_panel_confirmed
+                and live_panel_decision.votes >= args.panel_switch_votes
+                and live_panel_decision.confidence >= args.panel_switch_ratio
+            ):
+                active_panel_plate = live_panel_decision.plate
+                if active_panel_entry_index is not None:
+                    plate_panel_entries[active_panel_entry_index] = live_panel_decision
+
+            if (
+                live_panel_decision.plate
+                and live_panel_decision.votes >= args.panel_min_votes
+                and live_panel_decision.confidence >= args.panel_min_ratio
+            ):
+                if active_panel_entry_index is None and not is_recent_panel_duplicate(
+                    live_panel_decision, plate_panel_recent_frames, frame_index, fps, args
+                ) and not is_plate_already_listed(live_panel_decision.plate, plate_panel_entries):
+                    active_panel_entry_index = len(plate_panel_entries)
+                    plate_panel_entries.append(live_panel_decision)
+                elif active_panel_entry_index is not None and not active_panel_confirmed:
+                    plate_panel_entries[active_panel_entry_index] = live_panel_decision
+                if not active_panel_plate:
+                    active_panel_plate = live_panel_decision.plate
+
+            approved_decision = make_approved_count_decision(panel_valid_counts, args)
+            if approved_decision.status == "ONAYLANDI" and not is_recent_panel_duplicate(
+                approved_decision, plate_panel_recent_frames, frame_index, fps, args
+            ):
+                pending_panel_decision = approved_decision
+                active_panel_confirmed = True
+                if active_panel_entry_index is None:
+                    if not is_plate_already_listed(approved_decision.plate, plate_panel_entries):
+                        active_panel_entry_index = len(plate_panel_entries)
+                        plate_panel_entries.append(approved_decision)
+                else:
+                    plate_panel_entries[active_panel_entry_index] = approved_decision
+
+            if panel_valid_counts and absent_streak >= args.exit_frames:
+                if active_panel_confirmed and pending_panel_decision is not None:
+                    plate_panel_recent_frames[pending_panel_decision.plate] = frame_index
+                    print(
+                        f"Plate confirmed in panel @ frame {frame_index}: "
+                        f"{pending_panel_decision.plate} ({pending_panel_decision.votes}/{pending_panel_decision.total_valid_votes})"
+                    )
+                elif active_panel_entry_index is not None:
+                    remove_panel_entry(plate_panel_entries, active_panel_entry_index)
+
+                pending_panel_decision = None
+                panel_valid_counts.clear()
+                active_panel_entry_index = None
+                active_panel_confirmed = False
+                active_panel_plate = ""
+                panel_switch_counts.clear()
+            panel_dirty = False
 
         if args.vehicle_sessions and active_session is not None:
             switch_plate = should_switch_vehicle_session(active_session, frame_index, fps, args)
@@ -282,7 +374,7 @@ def main() -> None:
                 frame_valid_boxes,
                 preview_decision,
                 quality_candidates if args.show_candidates else [],
-                plate_panel_entries if args.vehicle_sessions else None,
+                plate_panel_entries,
                 plate_panel_state,
             )
             cv2.imshow(PREVIEW_WINDOW_NAME, preview)
@@ -325,7 +417,7 @@ def main() -> None:
     if args.use_soft_lock and soft_lock_plate and not locked_plate:
         locked_plate = choose_soft_lock_plate(exact_valid_counts, soft_lock_plate, args)
         locked_votes = exact_valid_counts[locked_plate]
-    decision = make_locked_decision(locked_plate, locked_votes, exact_valid_counts) if locked_plate else make_count_decision(exact_valid_counts, "MANUEL_KONTROL")
+    decision = make_locked_decision(locked_plate, locked_votes, exact_valid_counts) if locked_plate else make_approved_count_decision(exact_valid_counts, args)
     decision_time = time.perf_counter() - start
     event_id = "VID_" + datetime.now().strftime("%Y%m%d_%H%M%S")
     timings = {
@@ -400,6 +492,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--approve-session-min-ratio", type=float, default=0.75, help="Minimum top-plate vote ratio required to approve a vehicle session.")
     parser.add_argument("--panel-min-votes", type=int, default=3, help="Minimum top-plate votes required before showing an active plate in the preview panel.")
     parser.add_argument("--panel-min-ratio", type=float, default=0.60, help="Minimum top-plate vote ratio required before showing an active plate in the preview panel.")
+    parser.add_argument("--panel-dedup-seconds", type=float, default=5.0, help="Suppress repeated final panel entries for the same plate within this many seconds.")
+    parser.add_argument("--panel-switch-votes", type=int, default=6, help="Recent segment votes required before an unconfirmed panel row switches to a different plate.")
+    parser.add_argument("--panel-switch-ratio", type=float, default=0.55, help="Recent segment vote ratio required before an unconfirmed panel row switches to a different plate.")
     parser.add_argument("--session-lock-votes", type=int, default=8, help="Votes required before a session has a stable plate identity.")
     parser.add_argument("--session-switch-votes", type=int, default=6, help="Recent votes for a different plate required to split a vehicle session.")
     parser.add_argument("--session-switch-ratio", type=float, default=0.65, help="Recent vote ratio for a different plate required to split a vehicle session.")
@@ -409,6 +504,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--min-sharpness", type=float, default=45.0)
     parser.add_argument("--min-edge-density", type=float, default=0.015)
     parser.add_argument("--max-red-ratio", type=float, default=0.22)
+    parser.add_argument("--max-green-ratio", type=float, default=0.18, help="Reject candidates with too much green overlay/background.")
     parser.add_argument("--min-aspect-ratio", type=float, default=2.2)
     parser.add_argument("--max-aspect-ratio", type=float, default=8.5)
     parser.add_argument("--track-last-plate", action=argparse.BooleanOptionalAction, default=True, help="Track the last OCR-confirmed plate between OCR hits.")
@@ -517,6 +613,19 @@ def make_count_decision(counts: Counter, status: str) -> PlateDecision:
     )
 
 
+def make_approved_count_decision(counts: Counter, args: argparse.Namespace) -> PlateDecision:
+    if sum(counts.values()) < args.min_session_valid_votes:
+        return PlateDecision("", "OKUNAMADI", 0.0, 0, sum(counts.values()), dict(counts))
+
+    decision = make_count_decision(counts, "MANUEL_KONTROL")
+    if (
+        decision.votes >= args.approve_session_min_votes
+        and decision.confidence >= args.approve_session_min_ratio
+    ):
+        decision.status = "ONAYLANDI"
+    return decision
+
+
 def make_session_decision(counts: Counter, args: argparse.Namespace) -> PlateDecision:
     if sum(counts.values()) < args.min_session_valid_votes:
         return PlateDecision("", "OKUNAMADI", 0.0, 0, sum(counts.values()), dict(counts))
@@ -559,6 +668,30 @@ def finalize_plate_panel_entry(session: VehicleSession, decision: PlateDecision,
         entries[session.panel_entry_index] = decision
 
 
+def is_recent_panel_duplicate(
+    decision: PlateDecision,
+    recent_frames: dict[str, int],
+    frame_index: int,
+    fps: float,
+    args: argparse.Namespace,
+) -> bool:
+    if not decision.plate:
+        return False
+
+    cooldown_frames = int(args.panel_dedup_seconds * max(fps, 1))
+    last_frame = recent_frames.get(decision.plate)
+    return last_frame is not None and frame_index - last_frame <= cooldown_frames
+
+
+def is_plate_already_listed(plate: str, entries: list[PlateDecision]) -> bool:
+    return bool(plate) and any(entry.plate == plate for entry in entries)
+
+
+def remove_panel_entry(entries: list[PlateDecision], index: int) -> None:
+    if 0 <= index < len(entries):
+        del entries[index]
+
+
 def should_switch_vehicle_session(session: VehicleSession, frame_index: int, fps: float, args: argparse.Namespace) -> str:
     if sum(session.valid_counts.values()) < args.session_lock_votes:
         return ""
@@ -599,6 +732,7 @@ def make_ocr_debug_result(frame_index: int, fps: float, roi_index: int, result, 
         "sharpness": round(candidate.sharpness, 2),
         "edge_density": round(candidate.edge_density, 4),
         "red_ratio": round(candidate.red_ratio, 4),
+        "green_ratio": round(getattr(candidate, "green_ratio", 0.0), 4),
         "aspect_ratio": round(candidate.aspect_ratio, 3),
         "candidate_size": [candidate.width, candidate.height],
         "bbox_in_roi": candidate.bbox_in_roi,
@@ -728,6 +862,8 @@ def is_quality_candidate(candidate, args: argparse.Namespace) -> bool:
         return False
     if candidate.red_ratio > args.max_red_ratio:
         return False
+    if getattr(candidate, "green_ratio", 0.0) > args.max_green_ratio:
+        return False
     if candidate.aspect_ratio < args.min_aspect_ratio or candidate.aspect_ratio > args.max_aspect_ratio:
         return False
     return True
@@ -739,7 +875,8 @@ def quality_rank(candidate) -> float:
     edge_score = min(candidate.edge_density / 0.12, 1.0) * 0.20
     detector_score = candidate.score * 0.20
     red_score = (1.0 - min(candidate.red_ratio / 0.22, 1.0)) * 0.10
-    return detector_score + sharpness_score + edge_score + size_score + red_score
+    green_score = (1.0 - min(getattr(candidate, "green_ratio", 0.0) / 0.18, 1.0)) * 0.08
+    return detector_score + sharpness_score + edge_score + size_score + red_score + green_score
 
 
 def absolute_bbox(roi, bbox_in_roi, frame) -> tuple[int, int, int, int]:
@@ -830,7 +967,7 @@ def on_preview_mouse(event, x, y, flags, param) -> None:
 
 def draw_plate_panel(output, current_decision, panel_entries=None, panel_state=None) -> None:
     entries = list(panel_entries or [])
-    if not panel_entries and current_decision.plate and (
+    if panel_entries is None and current_decision.plate and (
         not entries
         or entries[-1].plate != current_decision.plate
         or entries[-1].status != current_decision.status
