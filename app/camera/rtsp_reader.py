@@ -10,6 +10,14 @@ os.environ.setdefault(
 )
 
 import cv2
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class CameraFrame:
+    frame_id: int
+    timestamp: float
+    frame: object
 
 
 class RTSPReader:
@@ -26,6 +34,8 @@ class RTSPReader:
         self._lock = threading.Lock()
         self._latest_frame = None
         self._latest_timestamp = 0.0
+        self._latest_frame_id = 0
+        self._last_delivered_frame_id = 0
         self._running = False
         self._thread: threading.Thread | None = None
 
@@ -52,13 +62,18 @@ class RTSPReader:
         return True
 
     def read(self):
-        deadline = time.monotonic() + 2.0
+        packet = self.read_packet()
+        return (True, packet.frame) if packet is not None else (False, None)
+
+    def read_packet(self, timeout_sec: float = 2.0) -> CameraFrame | None:
+        deadline = time.monotonic() + timeout_sec
         while time.monotonic() < deadline:
             with self._lock:
-                if self._latest_frame is not None:
-                    return True, self._latest_frame.copy()
+                if self._latest_frame is not None and self._latest_frame_id > self._last_delivered_frame_id:
+                    self._last_delivered_frame_id = self._latest_frame_id
+                    return CameraFrame(self._latest_frame_id, self._latest_timestamp, self._latest_frame.copy())
             time.sleep(0.005)
-        return False, None
+        return None
 
     def reconnect(self) -> bool:
         if self.cap is not None:
@@ -79,6 +94,8 @@ class RTSPReader:
         with self._lock:
             self._latest_frame = None
             self._latest_timestamp = 0.0
+            self._latest_frame_id = 0
+            self._last_delivered_frame_id = 0
 
     def _reader_loop(self) -> None:
         while self._running:
@@ -91,6 +108,7 @@ class RTSPReader:
                 with self._lock:
                     self._latest_frame = frame
                     self._latest_timestamp = time.time()
+                    self._latest_frame_id += 1
             else:
                 self.reconnect()
 

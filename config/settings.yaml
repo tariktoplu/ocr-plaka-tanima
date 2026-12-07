@@ -9,6 +9,7 @@ display:
   show_trigger_overlay: false
 
 virtual_line:
+  mode: "motion_band"  # motion_band | tracked_line_crossing
   x1: 330
   y1: 355
   x2: 900
@@ -18,6 +19,20 @@ virtual_line:
   min_motion_area: 3500
   required_consecutive_frames: 3
   cooldown_seconds: 4.0
+  crossing_direction: "both"  # both | positive | negative
+  crossing_hysteresis_px: 6
+
+tracking:
+  detector: "motion_mog2"
+  model_path: ""
+  confidence: 0.35
+  min_vehicle_area: 5000
+  iou_threshold: 0.20
+  max_missed_frames: 10
+
+rectification:
+  enabled: false
+  min_area_ratio: 0.20
 
 plate_search_roi:
   top_offset_from_line: 120
@@ -38,15 +53,32 @@ event:
   max_total_ocr_calls: 30
 
 ocr:
+  backend: "fast_plate_ocr_hub"  # fast_plate_ocr_hub | fast_plate_ocr_local
   model_name: "cct-s-v2-global-model"
+  device: "cpu"
+  model_path: ""
+  plate_config_path: ""
   early_stop_min_votes: 3
   early_stop_min_confidence: 0.80
   approve_min_votes: 3
   approve_min_vote_ratio: 0.60
   approve_min_confidence: 0.75
 
+performance:
+  profile: "low_resource_cpu"
+  detection_interval: 3
+  detector_input_width: 640
+  ocr_interval: 2
+  runtime_threads: 2
+  max_queue_size: 2
+
 output:
-  save_debug_candidates: true
+  save_debug_candidates: false
   save_best_crop: true
   save_event_json: true
   save_event_csv: true
+
+barrier:
+  enabled: false
+  dry_run: true
+  authorized_plates: []

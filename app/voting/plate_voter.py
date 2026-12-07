@@ -15,6 +15,8 @@ class PlateDecision:
     votes: int
     total_valid_votes: int
     vote_distribution: dict[str, int]
+    vote_ratio: float = 0.0
+    character_confidence: float = 0.0
 
 
 class PlateVoter:
@@ -49,7 +51,7 @@ class PlateVoter:
         valid = [item for item in self.results if item.valid]
         if not valid:
             status = "MANUEL_KONTROL" if self.results else "OKUNAMADI"
-            return PlateDecision("", status, 0.0, 0, 0, {})
+            return PlateDecision("", status, 0.0, 0, 0, {}, 0.0, 0.0)
 
         clusters = self._cluster(valid)
         best_key = max(clusters, key=lambda key: (len(clusters[key]), self._avg_conf(clusters[key])))
@@ -73,6 +75,8 @@ class PlateVoter:
             votes=votes,
             total_valid_votes=total,
             vote_distribution=dict(Counter(item.plate for item in valid)),
+            vote_ratio=ratio,
+            character_confidence=confidence,
         )
 
     def _cluster(self, results: list[OCRResult]) -> dict[str, list[OCRResult]]:

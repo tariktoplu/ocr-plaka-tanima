@@ -29,6 +29,7 @@ class EventStorage:
         roi_samples: list | None = None,
         timings: dict | None = None,
         ocr_results: list | None = None,
+        metadata: dict | None = None,
     ) -> Path:
         timestamp = datetime.now().isoformat(timespec="seconds")
         plate_part = decision.plate or "NO_PLATE"
@@ -51,6 +52,8 @@ class EventStorage:
             "plate": decision.plate,
             "status": decision.status,
             "confidence": round(decision.confidence, 4),
+            "character_confidence": round(getattr(decision, "character_confidence", decision.confidence), 4),
+            "vote_ratio": round(getattr(decision, "vote_ratio", 0.0), 4),
             "votes": decision.votes,
             "total_valid_votes": decision.total_valid_votes,
             "vote_distribution": decision.vote_distribution,
@@ -61,6 +64,7 @@ class EventStorage:
             "debug_paths": debug_paths,
             "timings": timings or {},
             "ocr_results": ocr_results or [],
+            **(metadata or {}),
         }
 
         if self.output_config.get("save_event_json", True):
@@ -104,6 +108,12 @@ class EventStorage:
             "decision_time_sec",
             "frames_used",
             "ocr_calls",
+            "track_id",
+            "trigger_source",
+            "crossing_direction",
+            "ocr_model",
+            "rectification_applied",
+            "access_authorized",
             "event_folder",
         ]
         row = {key: payload.get(key, "") for key in fields}

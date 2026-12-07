@@ -13,6 +13,12 @@ OpenCV ve OCR tabanli plaka tanima projesi. Sistem MP4 video veya RTSP kamera ak
 - Canli preview uzerinde ROI, plaka kutusu ve okunan plakalar paneli
 - Event JSON, CSV ve debug crop kaydi
 - Video altyazisi/renkli overlay gibi yanlis adaylari azaltmak icin kalite filtreleri
+- Kalici `track_id` veren hafif SORT-benzeri coklu arac takibi
+- `motion_band` ve gercek `tracked_line_crossing` tetik modlari
+- Istege bagli, guvenilir dortgen bulunamazsa crop'u bozmayan perspektif duzeltme
+- Hub veya yerel ONNX/config ile degistirilebilir OCR backend'i
+- Her fiziksel kare icin tek oy ve RTSP `frame_id`/timestamp tekillestirmesi
+- Varsayilan kapali ve dry-run fiziksel bariyer
 
 ## Kurulum
 
@@ -95,6 +101,17 @@ Ana canli uygulama:
 python main.py
 ```
 
+Linux/Raspberry Pi sinifi CPU hedefinde:
+
+```bash
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install --no-deps fast-plate-ocr
+RTSP_URL='rtsp://...' .venv/bin/python main.py
+```
+
+`onnxruntime` ARM64 wheel bulunabilirligi hedef OS/Python surumunde ayrica dogrulanmalidir. Intel OpenVINO, CUDA ve TensorRT varsayilan degildir.
+
 ## Kalibrasyon
 
 ```powershell
@@ -127,6 +144,59 @@ Onemli bolumler:
 - `event`: event suresi, frame ve OCR limitleri
 - `ocr`: model adi ve voting esikleri
 - `output`: JSON, CSV ve debug crop kayit ayarlari
+
+Yeni ayarlar:
+
+- `virtual_line.mode`: `motion_band` mevcut hareket bandini event'e baglar; `tracked_line_crossing` arac alt-orta noktasinin sonlu segmenti gercek gecisini kullanir.
+- `virtual_line.crossing_direction`: `both`, `positive` veya `negative`; `crossing_hysteresis_px` cizgi titremesini bastirir.
+- `tracking.detector`: agirliksiz fallback `motion_mog2` veya `onnx_yolo`. MOG2 semantik arac sinifi degil, hareketli blob detector'udur. Gercek arac siniflandirmasi icin COCO car/motorcycle/bus/truck cikisli kucuk YOLO ONNX agirligini `model_path` ile verin; agirlik/lisans bu depoya dahil degildir.
+- `rectification.enabled`: OCR oncesi OpenCV dortgen arama/warp. Guvenilmez geometride orijinal crop kullanilir.
+- `ocr.backend`: hub icin `fast_plate_ocr_hub`; fine-tune ONNX icin `fast_plate_ocr_local`. Yerel modda `model_path` ile eslesen `plate_config_path` zorunludur.
+- `performance`: detector/OCR araliklari, detector genisligi, thread ve kuyruk limitleri. Debug kaydi uretim varsayilaninda kapalidir.
+- `barrier.enabled`/`dry_run`/`authorized_plates`: OCR `ONAYLANDI` sonucu erisim yetkisi anlamina gelmez; bariyer ancak plaka ayri allowlist'te ise cagirilir ve varsayilan yine dry-run'dir.
+
+## Model degistirme ve karsilastirma
+
+Global XS referans icin bir config kopyasinda:
+
+```yaml
+ocr:
+  backend: fast_plate_ocr_hub
+  model_name: cct-xs-v2-global-model
+  device: cpu
+```
+
+Yerel Türkiye fine-tune modeli icin (agirlik bu depoya dahil degildir):
+
+```yaml
+ocr:
+  backend: fast_plate_ocr_local
+  model_name: tr-finetune-v1
+  model_path: models/tr-finetune-v1.onnx
+  plate_config_path: models/tr-finetune-v1-plate-config.yaml
+  device: cpu
+```
+
+Ayni crop ve arac/gecis bazli split uzerinde karsilastirma:
+
+```bash
+.venv/bin/python tools/evaluate_ocr.py --manifest data/eval/manifest.csv \
+  --config config/global.yaml --config config/turkish-local.yaml \
+  --rectification both --split test --output evaluation.json
+```
+
+Manifest sutunlari `image,plate,vehicle_id,split` olmalidir. Ayni arac/gecisin komsu karelerini farkli split'lere koymayin. Arac detector araligi karsilastirmasi icin config kopyalarinda `performance.detection_interval` degistirilir. Raporlayici tam-plaka dogrulugu, CER, OCR suresi/FPS ve tahminleri verir; gercek video event metrikleri icin ground-truth event manifesti gerekir.
+
+Model arastirmasi ve neden hazir bir modele `Turkiye fine-tuned` denmedigi [docs/model_research.md](docs/model_research.md) dosyasindadir.
+
+## Test
+
+```bash
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m pytest -q
+```
+
+Testler sentetik geometri/durum testleridir; saha OCR dogrulugu veya Raspberry Pi benchmark'i degildir.
 
 ## Cikti Dosyalari
 

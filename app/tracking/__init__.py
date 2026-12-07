@@ -1,0 +1,1 @@
+"""Lightweight vehicle tracking primitives."""

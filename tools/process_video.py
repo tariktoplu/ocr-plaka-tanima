@@ -20,6 +20,7 @@ from app.ocr.plate_ocr_engine import PlateOCREngine
 from app.storage.event_storage import EventStorage
 from app.voting.plate_voter import PlateDecision
 from app.voting.plate_voter import PlateVoter
+from app.pipeline.stream_processor import StreamProcessor
 
 
 PREVIEW_WINDOW_NAME = "Video ANPR"
@@ -54,6 +55,7 @@ class VehicleSession:
 def main() -> None:
     args = parse_args()
     config = load_config(args.config)
+    cv2.setNumThreads(max(1, int(config.get("performance", {}).get("runtime_threads", 2))))
     video_path = Path(args.video)
     if not video_path.exists():
         raise FileNotFoundError(f"Video file not found: {video_path}")
@@ -77,7 +79,8 @@ def main() -> None:
         print(f"ROI {idx}: x1={roi[0]} y1={roi[1]} x2={roi[2]} y2={roi[3]}")
 
     detector = OpenCVPlateDetector(max_candidates=int(config["event"]["max_candidates_per_frame"]))
-    ocr = PlateOCREngine(config["ocr"]["model_name"])
+    ocr = PlateOCREngine(config["ocr"])
+    stream_processor = StreamProcessor(config)
     voter = PlateVoter(
         early_stop_min_votes=int(config["ocr"]["early_stop_min_votes"]),
         early_stop_min_confidence=float(config["ocr"]["early_stop_min_confidence"]),
@@ -137,6 +140,7 @@ def main() -> None:
             continue
 
         frames_used += 1
+        stream_result = stream_processor.process(frame, frame_index, frame_index / max(fps, 1))
         frame_valid_boxes = []
         all_candidates = []
         for roi_index, roi in enumerate(rois):
@@ -205,9 +209,11 @@ def main() -> None:
                 active_session.best_crop = candidate.crop.copy()
 
             if args.ocr_variants:
-                result, variant_results = ocr.recognize_variants(candidate.crop)
+                rectified = stream_processor.rectify_plate(candidate.crop)
+                result, variant_results = ocr.recognize_variants(rectified.image)
             else:
-                result = ocr.recognize(candidate.crop)
+                rectified = stream_processor.rectify_plate(candidate.crop)
+                result = ocr.recognize(rectified.image)
                 variant_results = [result]
             ocr_calls += len(variant_results)
             if active_session is not None:
@@ -726,6 +732,9 @@ def make_ocr_debug_result(frame_index: int, fps: float, roi_index: int, result, 
         "raw_output_repr": result.raw_output_repr,
         "plate": result.plate,
         "confidence": round(result.confidence, 4),
+        "character_confidence": result.character_confidence,
+        "region_confidence": result.region_confidence,
+        "model_name": result.model_name,
         "valid": result.valid,
         "candidate_score": round(candidate.score, 4),
         "candidate_quality": round(quality_rank(candidate), 4),

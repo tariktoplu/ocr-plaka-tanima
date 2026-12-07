@@ -3,3 +3,4 @@ numpy
 requests
 PyYAML
 python-dotenv
+onnxruntime>=1.17
